@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Field Journal: a free offline bird life list</title>
-<meta name="build" content="v5.5">
+<meta name="build" content="v5.6">
 <meta name="description" content="A free birding life list and collector cards that work offline. Pick your region, mark what you see, photograph male and female. No account, nothing leaves your phone.">
 <meta name="theme-color" content="#8b4513">
 <link rel="manifest" href="manifest.json">
@@ -659,7 +659,7 @@ body.mode-cards #cards-view { display:block; }
     </div>
   </div>
 </div>
-<button class="version-badge" id="version-badge" onclick="checkForUpdate()" aria-label="Check for an update">v5.5 · Dec 1</button>
+<button class="version-badge" id="version-badge" onclick="checkForUpdate()" aria-label="Check for an update">v5.6 · Dec 1</button>
 <div class="toast" id="toast"></div>
 
 <!-- ═══ ADD SPECIES PANEL ═══ -->
@@ -704,7 +704,7 @@ body.mode-cards #cards-view { display:block; }
 
 <script>
 /* ══════════════════════════════════════════════════════════════
-   FIELD JOURNAL: BIRD TRACKER  v5.5 (public build, starts empty)
+   FIELD JOURNAL: BIRD TRACKER  v5.6 (public build, starts empty)
    Pack-based architecture:
      - Species data lives in packs/*.json, loaded at runtime
      - Sightings are keyed by species NAME and stored separately,
@@ -712,7 +712,7 @@ body.mode-cards #cards-view { display:block; }
      - Everything saves on-device. No account, no cloud, no tracking.
    ══════════════════════════════════════════════════════════════ */
 
-const VERSION = 'v5.5';
+const VERSION = 'v5.6';
 const BUILD_DATE = 'Dec 1';
 const SK = { // versioned storage keys
   pack:      'bft_v1_pack',

@@ -1,6 +1,6 @@
 # Field Journal Roadmap
 
-**Current:** v5.5 · Dec 1 2026 (public build), Ohio pack 2026-11-30
+**Current:** v5.6 · Dec 1 2026 (public build), Ohio pack 2026-11-30
 
 ## Shipped
 - v4.6: region packs loaded at runtime, Ohio pack (269 species from eBird),
@@ -17,6 +17,7 @@
   a `packVersion` and installed phones pick up a newer pack automatically
 - v5.4: guide text on the photo rule matches how it works now
 - v5.5: new app icon (teal journal, orange bird) for the home screen, browser tab and iPhone
+- v5.6: icon recropped so the whole journal shows inside rounded masks
 - Dec 1 2026, pack builder: merges species-fieldmarks.json (mono, male, female), refuses to build with gaps, --report lists what's missing and possible renames, stamps packVersion, strips em dashes from prose; regions.md now covers all 48 states plus DC (DE, MD, DC added to Northeast; AR, LA to Southeast); ebird-download-checklist.md added; eBird terms noted in the README
 
 ## Locked decisions
