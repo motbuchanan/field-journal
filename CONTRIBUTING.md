@@ -11,12 +11,12 @@ For each state in your region:
 2. Go to `https://ebird.org/barchart?r=US-OH` (swap `US-OH` for your state).
 3. Click **Change Date**. Set **Entire Year**, and years **2015 to now**.
 
-   Don't use 1900. Bird ranges have shifted — cardinals moved north, ravens
+   Don't use 1900. Bird ranges have shifted: cardinals moved north, ravens
    returned to the Northeast, collared-doves arrived in the 90s. A century-wide
    window blends today's distribution with a century of obsolete ones.
 
 4. Scroll to the very bottom. Click **Download Histogram Data**.
-5. It saves as a `.txt` file. Leave it alone — don't open it in Excel, don't
+5. It saves as a `.txt` file. Leave it alone. Don't open it in Excel, don't
    rename it. The script reads it as-is.
 
 State codes for each region are in [regions.md](regions.md).
@@ -27,7 +27,7 @@ State codes for each region are in [regions.md](regions.md).
         --input ~/Downloads/ebird_US-OH_*.txt \
         --id ohio \
         --name "Ohio" \
-        --subtitle "269 species — from eBird checklists" \
+        --subtitle "269 species from eBird checklists" \
         --min-freq 0.005 \
         --out pack-ohio.json
 
@@ -39,7 +39,7 @@ Multiple states in one region? Pass them all:
 
 Each state is weighted by how many checklists it contributes. A species on
 30% of Kansas lists but absent from heavily-birded Ohio comes out *uncommon*
-region-wide, not common — which is correct.
+region-wide, not common. That's correct.
 
 ## 3. Register it
 
@@ -48,7 +48,7 @@ Add an entry to `packs.json`:
     {
       "id": "ohio",
       "name": "Ohio",
-      "subtitle": "269 species — from eBird checklists",
+      "subtitle": "269 species from eBird checklists",
       "speciesCount": 269,
       "file": "pack-ohio.json",
       "status": "available"
@@ -56,10 +56,39 @@ Add an entry to `packs.json`:
 
 ## 4. Bump the version
 
-Two places, and they **must match**, or installed phones never see the update:
+These **must match**, or installed phones never see the update:
 
-- the version badge in `index.html`
+- `<meta name="build">`, `const VERSION`, `BUILD_DATE` and the badge text in `index.html`
 - `const VERSION` in `sw.js`
+
+Tapping the version badge in the app checks for a newer build and loads it.
+
+## The mono field
+
+Each species can carry `"mono": true` (male and female look alike, so one
+photo completes its card) or `"mono": false` (two photos, male and female).
+Check it against a real field guide. When a species has no `mono` value the
+app falls back to reading the female plumage text, and with no text at all it
+asks for two photos.
+
+## species-fieldmarks.json
+
+One entry per species, shared by every pack:
+
+    { "name": "Snowy Owl", "mono": false,
+      "male": "Big white owl with yellow eyes...",
+      "female": "Much more heavily barred...",
+      "source": "https://en.wikipedia.org/wiki/Snowy_owl",
+      "note": "optional: why a call was made" }
+
+`male` and `female` are short field marks written in our own words. `mono`
+follows one rule: false only when an ordinary birder can reliably tell the
+adult sexes apart in a photo. Size-only or very subtle differences count as
+alike. Every Ohio species has an entry; a new region adds entries for its
+new species, and the pack builder will refuse to build a pack with gaps.
+
+Packs carry a `packVersion` (a date). Bump it when a pack changes so
+installed phones swap in the new copy.
 
 ## 5. Open a PR
 
@@ -81,7 +110,7 @@ a pack doesn't fill up with birds nobody will see.
 
 ## Writing species accounts
 
-`species-*.py` holds the hand-written accounts — plumage, diet,
+`species-*.py` holds the hand-written accounts: plumage, diet,
 habitat, behavior. A species with no account still ships; it just gets a
 name, a status and a frequency. Adding one is a single `S(...)` call.
 

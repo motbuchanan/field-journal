@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Field Journal — Bird Tracker</title>
+<title>Field Journal: a free offline bird life list</title>
+<meta name="build" content="v5.4">
+<meta name="description" content="A free birding life list and collector cards that work offline. Pick your region, mark what you see, photograph male and female. No account, nothing leaves your phone.">
 <meta name="theme-color" content="#8b4513">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Special+Elite&family=IM+Fell+English:ital@0;1&family=Cutive+Mono&display=swap" rel="stylesheet">
+<link href="fonts.css" rel="stylesheet">
 <style>
 :root {
   --paper:#f2e8d5; --paper-dark:#e8d9be;
@@ -190,7 +192,7 @@ body {
 }
 .arrow { color:var(--gold); font-size:14px; font-family:serif; }
 .no-results { padding:50px 16px 50px 52px; font-family:'Caveat',cursive; font-size:16px; color:var(--muted); }
-.backup-row { display:flex; gap:8px; padding:20px 16px 0 52px; flex-wrap:wrap; }
+.backup-row { display:flex; gap:8px; padding:20px 16px 96px 52px; flex-wrap:wrap; }
 
 /* ═══ DETAIL VIEW ═══ */
 #detail-view {
@@ -275,6 +277,8 @@ body {
   color:rgba(40,20,0,0.5); text-transform:uppercase; margin-bottom:3px;
 }
 .stat-value { font-family:'Caveat',cursive; font-size:16px; font-weight:700; line-height:1.1; }
+.sex-tab { min-height:44px; }
+body { padding-bottom:calc(52px + env(safe-area-inset-bottom)); }
 .sex-tabs { display:flex; border:1.5px solid rgba(139,69,19,0.35); margin-bottom:8px; }
 .sex-tab {
   flex:1; padding:7px; font-family:'Caveat',cursive; font-size:14px;
@@ -361,11 +365,18 @@ body {
 .panel-clear {
   padding:9px 12px; background:transparent; color:var(--muted);
   border:1px solid rgba(139,112,80,0.3); font-family:'Caveat',cursive;
-  font-size:12px; cursor:pointer; transition:all .18s;
+  font-size:12px; cursor:pointer; transition:all .18s; min-height:44px;
 }
 .panel-clear:hover { border-color:var(--leather); color:var(--leather); }
+#ask-sheet { position:fixed; inset:0; background:rgba(26,14,4,0.55); z-index:400; display:flex; align-items:flex-end; justify-content:center; }
+.ask-box { background:var(--paper); width:100%; max-width:480px; padding:20px 18px calc(18px + env(safe-area-inset-bottom)); border-top:3px solid var(--leather); }
+.ask-title { font-family:'Special Elite',serif; font-size:18px; color:var(--leather-dk); margin-bottom:8px; }
+.ask-text { font-size:15px; line-height:1.45; color:var(--ink); margin-bottom:16px; }
+.ask-btns { display:flex; flex-wrap:wrap; gap:10px; }
+.ask-btns button { flex:1 1 140px; min-height:44px; font-family:'Special Elite',serif; font-size:15px; background:transparent; color:var(--leather-dk); border:1.5px solid var(--leather); cursor:pointer; }
+.ask-btns button.primary { background:var(--leather); color:#f5e6c8; }
 .version-badge {
-  position:fixed; bottom:10px; right:10px;
+  position:fixed; bottom:calc(10px + env(safe-area-inset-bottom)); left:10px;
   font-family:'Cutive Mono',monospace; font-size:11px; font-weight:bold;
   letter-spacing:1px;
   color:var(--gold-lt); z-index:200; cursor:pointer;
@@ -374,6 +385,7 @@ body {
   padding:4px 9px;
   box-shadow:0 2px 6px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,220,150,0.25);
   transform:rotate(-2deg);
+  min-height:32px;
 }
 
 /* ═══ MODE TABS (Field Notes / Cards) ═══ */
@@ -595,6 +607,7 @@ body.mode-cards #cards-view { display:block; }
   <div class="backup-row">
     <button class="panel-clear" onclick="exportData()">⬇ Export my list</button>
     <button class="panel-clear" onclick="document.getElementById('import-file').click()">⬆ Restore backup</button>
+    <button class="panel-clear" onclick="clearTargets()">☆ Clear targets</button>
     <input type="file" id="import-file" accept=".json" style="display:none" onchange="importData(event)">
   </div>
 </div>
@@ -645,7 +658,7 @@ body.mode-cards #cards-view { display:block; }
     </div>
   </div>
 </div>
-<div class="version-badge" onclick="toast('Field Journal v5.1 · Sep 2')">v5.1 · Sep 2</div>
+<button class="version-badge" id="version-badge" onclick="checkForUpdate()" aria-label="Check for an update">v5.4 · Nov 30</button>
 <div class="toast" id="toast"></div>
 
 <!-- ═══ ADD SPECIES PANEL ═══ -->
@@ -690,7 +703,7 @@ body.mode-cards #cards-view { display:block; }
 
 <script>
 /* ══════════════════════════════════════════════════════════════
-   FIELD JOURNAL — BIRD TRACKER  v5.0 (Cards layer)
+   FIELD JOURNAL: BIRD TRACKER  v5.4 (public build, starts empty)
    Pack-based architecture:
      - Species data lives in packs/*.json, loaded at runtime
      - Sightings are keyed by species NAME and stored separately,
@@ -698,7 +711,8 @@ body.mode-cards #cards-view { display:block; }
      - Everything saves on-device. No account, no cloud, no tracking.
    ══════════════════════════════════════════════════════════════ */
 
-const VERSION = 'v5.1';
+const VERSION = 'v5.4';
+const BUILD_DATE = 'Nov 30';
 const SK = { // versioned storage keys
   pack:      'bft_v1_pack',
   packMeta:  'bft_v1_packmeta',
@@ -706,7 +720,8 @@ const SK = { // versioned storage keys
   custom:    'bft_v1_custom',
   targets:   'bft_v1_targets',
   seeded:    'bft_v1_seeded',
-  guide:     'bft_v1_guide'
+  guide:     'bft_v1_guide',
+  sampleNote:'bft_v1_samplenote'
 };
 
 // ── Guarded storage (falls back to memory if localStorage blocked) ──
@@ -745,24 +760,21 @@ function sighting(name) { return SIGHTINGS[name] || { seen:false, notes:'' }; }
 // ══════════════════════════════════════════════════════════════
 // CARDS — targets, photos, mono rule, points
 // ══════════════════════════════════════════════════════════════
-// Seed list: Mot's Merlin life list, Sep 2 2026. Loaded once (SK.seeded).
-const SEED_TARGETS = ["Canada Goose","Wood Duck","Mallard","Mourning Dove","Chimney Swift",
-"Ruby-throated Hummingbird","Killdeer","Great Blue Heron","Turkey Vulture","Red-shouldered Hawk",
-"Red-tailed Hawk","Red-bellied Woodpecker","Downy Woodpecker","Hairy Woodpecker","Northern Flicker",
-"Great Crested Flycatcher","Red-eyed Vireo","Blue Jay","American Crow","Black-capped Chickadee",
-"Tufted Titmouse","Barn Swallow","White-breasted Nuthatch","Carolina Wren","European Starling",
-"Gray Catbird","Eastern Bluebird","American Robin","House Sparrow","House Finch","American Goldfinch",
-"Chipping Sparrow","Field Sparrow","Song Sparrow","Swamp Sparrow","Eastern Towhee","Baltimore Oriole",
-"Red-winged Blackbird","Brown-headed Cowbird","Common Grackle","Common Yellowthroat","Northern Cardinal",
-"Rose-breasted Grosbeak","Indigo Bunting","Trumpeter Swan","Green-winged Teal","Ruddy Duck","Wild Turkey",
-"Green Heron","Osprey","Cooper's Hawk","Bald Eagle","American Kestrel","White-eyed Vireo","Brown Thrasher",
-"Cedar Waxwing","Northern Bobwhite","Rock Pigeon","White-winged Dove","American Barn Owl"];
-// Species on the seed list that the Ohio pack doesn't carry — added as custom.
-const SEED_CUSTOM = [
-  { name:'Northern Bobwhite', sci:'Colinus virginianus', tags:['songbird'], status:'rare' },
-  { name:'White-winged Dove',  sci:'Zenaida asiatica',   tags:['songbird'], status:'rare' },
-  { name:'American Barn Owl',  sci:'Tyto furcata',       tags:['raptor'],   status:'rare' }
-];
+// LEGACY_SAMPLE: v5.0 and v5.1 shipped with a built-in sample target list and
+// marked those birds seen on first launch. This build ships empty. The names
+// stay here only so an install that got the sample can remove it cleanly.
+const LEGACY_SAMPLE = ["Canada Goose","Wood Duck","Mallard","Mourning Dove","Chimney Swift",
+  "Ruby-throated Hummingbird","Killdeer","Great Blue Heron","Turkey Vulture","Red-shouldered Hawk",
+  "Red-tailed Hawk","Red-bellied Woodpecker","Downy Woodpecker","Hairy Woodpecker","Northern Flicker",
+  "Great Crested Flycatcher","Red-eyed Vireo","Blue Jay","American Crow","Black-capped Chickadee",
+  "Tufted Titmouse","Barn Swallow","White-breasted Nuthatch","Carolina Wren","European Starling",
+  "Gray Catbird","Eastern Bluebird","American Robin","House Sparrow","House Finch","American Goldfinch",
+  "Chipping Sparrow","Field Sparrow","Song Sparrow","Swamp Sparrow","Eastern Towhee","Baltimore Oriole",
+  "Red-winged Blackbird","Brown-headed Cowbird","Common Grackle","Common Yellowthroat","Northern Cardinal",
+  "Rose-breasted Grosbeak","Indigo Bunting","Trumpeter Swan","Green-winged Teal","Ruddy Duck","Wild Turkey",
+  "Green Heron","Osprey","Cooper's Hawk","Bald Eagle","American Kestrel","White-eyed Vireo","Brown Thrasher",
+  "Cedar Waxwing","Northern Bobwhite","Rock Pigeon","White-winged Dove","American Barn Owl"];
+const LEGACY_SAMPLE_CUSTOM = ['Northern Bobwhite','White-winged Dove','American Barn Owl'];
 
 // Sexes look alike → one photo completes the card.
 // Derived from the pack's female text, minus species where the text says
@@ -773,13 +785,22 @@ const MONO_NOT = new Set(['Downy Woodpecker','Hairy Woodpecker','Northern Flicke
 function isMono(b) {
   const s = sighting(b.name);
   if (s.mono === true || s.mono === false) return s.mono;   // user override
+  if (b.mono === true || b.mono === false) return b.mono;   // pack says so
   if (b.custom) return false;
   if (MONO_NOT.has(b.name)) return false;
   return MONO_RE.test(String(b.female || '').trim());
 }
 function slotsFor(b) { return isMono(b) ? ['bird'] : ['male','female']; }
 function photoKey(name, sex) { return name + '|' + sex; }
-function photoOf(name, sex) { return PHOTOS[photoKey(name, sex)] || null; }
+// Which stored photo fills a slot. A bird's photo rule can change when a pack
+// improves, so a one-photo card falls back to an old male or female shot, and
+// a two-photo card shows an old one-photo shot in the male slot.
+function shownKey(name, sex) {
+  const order = sex === 'bird' ? ['bird','male','female'] : sex === 'male' ? ['male','bird'] : ['female'];
+  for (const s of order) { const k = photoKey(name, s); if (PHOTOS[k]) return k; }
+  return null;
+}
+function photoOf(name, sex) { const k = shownKey(name, sex); return k ? PHOTOS[k] : null; }
 
 // Card value from eBird frequency (freq = % of checklists). Rarer = more.
 function tierPts(b) {
@@ -890,7 +911,7 @@ function photoPicked(e) {
 async function removePhoto(sex, ev) {
   if (ev) ev.stopPropagation();
   if (!currentBird) return;
-  const k = photoKey(currentBird.name, sex);
+  const k = shownKey(currentBird.name, sex) || photoKey(currentBird.name, sex);
   delete PHOTOS[k];
   await idbDel(k);
   renderPhotoSection(); renderCards();
@@ -1008,12 +1029,12 @@ const GUIDE = [
 
   { label:'Cards · 2 of 4', title:'Male and female, or just one shot',
     body: () => `
-    <div class="guide-text">When the sexes look different, the card has <b>two slots</b>, ♂ and ♀. When they look the same, one photo completes the card. The app reads this from the field guide text, and you can flip it per bird with the checkbox on the bird's page.</div>
+    <div class="guide-text">When the sexes look different, the card has <b>two slots</b>, ♂ and ♀. When they look the same, one photo completes the card. Each bird's call was checked against a field guide, and you can flip it per bird with the checkbox on the bird's page.</div>
     ${ex('Two kinds of card', [
       exCard('Wood Duck', { seen:true, photos:['male','female'], colors:[['#2f6b3a','#c8962a'],['#7a6a55','#3d3a33']] }),
       exCard('Blue Jay', { seen:true, photos:['bird'], colors:[['#3a6fb0','#dfe8f2']] })
     ], ['Wood Duck: two slots','Blue Jay: one slot'])}
-    <div class="guide-text">Downy Woodpecker, Northern Flicker, Eastern Towhee and a few others are forced to two slots even though the text says "identical," because a real field mark separates them.</div>` },
+    <div class="guide-text">Close calls, like a female that is only a shade duller or a bit bigger, count as one photo. Two slots means you can really tell them apart.</div>` },
 
   { label:'Cards · 3 of 4', title:'Rarer birds are worth more',
     body: () => `
@@ -1026,12 +1047,12 @@ const GUIDE = [
 
   { label:'Cards · 4 of 4', title:'Targets: the birds you\'re chasing',
     body: () => `
-    <div class="guide-text">The <b>★ Targets</b> filter is the default view. It holds the birds you're going after right now, so you're not scrolling 269 species to find your next shot.</div>
+    <div class="guide-text">The <b>★ Targets</b> filter is the default view. It holds the birds you're going after right now, so you're not scrolling the whole region to find your next shot.</div>
     ${ex('Starred cards', [
       exCard('Cedar Waxwing', { seen:true, target:true, colors:[] }),
       exCard('Cedar Waxwing', { seen:true, colors:[] })
     ], ['On the target list','Not on it'])}
-    <div class="guide-text">Your life list was loaded as the starting targets. Open any bird's page and tap <b>☆ Add to targets</b> to chase something new, or tap the same button to drop one you've finished.</div>
+    <div class="guide-text">To start a list, open any bird's page and tap <b>☆ Add to targets</b> to chase something new, or tap the same button to drop one you've finished.</div>
     <div class="guide-text">Other filters: <b>In progress</b> shows seen-or-half cards, <b>Complete</b> shows gold ones, <b>Not started</b> shows blanks.</div>` },
 
   { label:'Photos & backup', title:'Where your photos go',
@@ -1102,8 +1123,13 @@ function renderCards() {
   // Sort: complete first, then in progress, then seen, then blank; rarer first within
   const rank = { full:0, half:1, seen:2, blank:3 };
   pool.sort((a,b) => (rank[cardState(a)] - rank[cardState(b)]) || (tierPts(b) - tierPts(a)) || a.name.localeCompare(b.name));
+  if (!pool.length) {
+    grid.innerHTML = cardFilter === 'targets'
+      ? '<div class="no-results" style="grid-column:1/-1">No targets yet.<br>Open any bird and tap ☆ Add to targets,<br>or tap All to see every card.</div>'
+      : '<div class="no-results" style="grid-column:1/-1">No cards here yet.</div>';
+    return;
+  }
 
-  if (!pool.length) { grid.innerHTML = '<div class="no-results">No cards here yet.</div>'; return; }
   grid.innerHTML = pool.map((b, i) => {
     const st = cardState(b);
     const slots = slotsFor(b);
@@ -1136,32 +1162,103 @@ document.getElementById('card-filters').addEventListener('click', e => {
   renderCards();
 });
 
-// One-time seed of the target list + life list
-function seedTargets() {
-  if (recall(SK.seeded, false)) return;
-  const have = new Set(allBirds().map(b => b.name.toLowerCase()));
-  SEED_CUSTOM.forEach(c => {
-    if (!have.has(c.name.toLowerCase())) CUSTOM.push(Object.assign({ order:'', emoji:'🐦', custom:true }, c));
-  });
-  let marked = 0;
-  SEED_TARGETS.forEach(n => {
-    TARGETS.add(n);
-    const s = sighting(n);
-    if (!s.seen) { SIGHTINGS[n] = Object.assign({}, s, { seen:true }); marked++; }
-  });
-  store(SK.custom, CUSTOM);
-  store(SK.sightings, SIGHTINGS);
-  store(SK.targets, Array.from(TARGETS));
-  store(SK.seeded, true);
-  if (marked) setTimeout(() => toast(`Life list loaded: ${SEED_TARGETS.length} targets`), 400);
+// One-time notice for installs that received the old built-in sample list.
+// SK.seeded was only ever written by that sample loader, so it marks them.
+function maybeSampleNotice() {
+  if (!recall(SK.seeded, false) || recall(SK.sampleNote, false)) return;
+  if (!LEGACY_SAMPLE.some(n => TARGETS.has(n))) { store(SK.sampleNote, true); return; }
+  askSheet('A note about your targets',
+    'Earlier versions of Field Journal came with a sample target list and marked those birds as seen. If those are not your birds, you can clear them. Birds with your notes or photos stay marked. Any other bird on that sample list gets unmarked, even if you really saw it.',
+    [{ label:'Keep them', primary:true, run:() => store(SK.sampleNote, true) },
+     { label:'Clear the sample', run:() => { clearSample(); store(SK.sampleNote, true); } }]);
 }
+// Removes the sample: targets off, and seen marks off where the bird has no
+// notes and no photos (anything the user added is left alone).
+function clearSample() {
+  let n = 0;
+  LEGACY_SAMPLE.forEach(name => {
+    TARGETS.delete(name);
+    const s = SIGHTINGS[name];
+    const hasPhoto = Object.keys(PHOTOS).some(k => k.split('|')[0] === name);
+    if (s && s.seen && !String(s.notes||'').trim() && !hasPhoto) {
+      if (Object.keys(s).every(k => k === 'seen' || k === 'notes')) delete SIGHTINGS[name];
+      else s.seen = false;   // keep the user's own settings (like the one-photo switch)
+      n++;
+    }
+  });
+  CUSTOM = CUSTOM.filter(c => !(LEGACY_SAMPLE_CUSTOM.includes(c.name) && !String((SIGHTINGS[c.name]||{}).notes||'').trim()
+                            && !Object.keys(PHOTOS).some(k => k.split('|')[0] === c.name)));
+  store(SK.custom, CUSTOM); store(SK.sightings, SIGHTINGS); store(SK.targets, Array.from(TARGETS));
+  renderList(); renderCards(); updateCount();
+  toast(`Sample cleared${n ? `: ${n} birds unmarked` : ''}`);
+}
+function clearTargets() {
+  if (!TARGETS.size) { toast('No targets to clear'); return; }
+  askSheet('Clear all targets?',
+    `This takes the star off ${TARGETS.size === 1 ? 'your 1 target bird' : `all ${TARGETS.size} target birds`}. Sightings, notes and photos stay.`,
+    [{ label:'Keep them', primary:true, run:() => {} },
+     { label:'Clear targets', run:() => { TARGETS.clear(); store(SK.targets, []); renderList(); renderCards(); toast('Targets cleared'); } }]);
+}
+// Small bottom sheet with buttons (no browser dialogs).
+function askSheet(title, text, buttons) {
+  const old = document.getElementById('ask-sheet'); if (old) old.remove();
+  const el = document.createElement('div'); el.id = 'ask-sheet';
+  el.innerHTML = `<div class="ask-box" role="dialog" aria-modal="true"><div class="ask-title"></div><div class="ask-text"></div><div class="ask-btns"></div></div>`;
+  el.querySelector('.ask-title').textContent = title;
+  el.querySelector('.ask-text').textContent = text;
+  const row = el.querySelector('.ask-btns');
+  buttons.forEach(b => {
+    const btn = document.createElement('button');
+    btn.textContent = b.label; if (b.primary) btn.className = 'primary';
+    btn.onclick = () => { el.remove(); b.run(); };
+    row.appendChild(btn);
+  });
+  document.body.appendChild(el);
+}
+
+// ── Update check: tap the version badge ──
+async function checkForUpdate() {
+  if (!navigator.onLine) { toast(`${VERSION} · ${BUILD_DATE}. No connection, could not check.`); return; }
+  toast('Checking for an update...');
+  try {
+    const txt = await (await fetch(location.pathname, { cache:'no-store' })).text();
+    const m = txt.match(/<meta name="build" content="([^"]+)">/);
+    if (!m) throw new Error('no build');
+    if (m[1] === VERSION) { toast(`You have the newest version, ${VERSION} · ${BUILD_DATE}`); return; }
+    toast(`Updating to ${m[1]}...`);
+    try { sessionStorage.setItem('fj_upd', m[1]); } catch(e) {}
+    try {
+      const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration();
+      if (reg) await reg.update();
+    } catch(e) {}
+    setTimeout(() => location.replace(location.pathname + '?v=' + encodeURIComponent(m[1])), 600);
+  } catch(e) {
+    toast(`${VERSION} · ${BUILD_DATE}. Could not check right now.`);
+  }
+}
+// After an update reload: say so if the newer build didn't actually arrive.
+(function updateLanded() {
+  let want = null;
+  try { want = sessionStorage.getItem('fj_upd'); sessionStorage.removeItem('fj_upd'); } catch(e) { return; }
+  if (!want) return;
+  setTimeout(() => toast(want === VERSION ? `Updated to ${VERSION} · ${BUILD_DATE}` : `The update isn't fully live yet. Try again in a minute.`), 900);
+})();
+// Version buster: if the deployed page is a newer build, load it once.
+(function bustStale() {
+  if (location.protocol === 'file:') return;
+  try { if (sessionStorage.getItem('fj_bust') === VERSION) return; sessionStorage.setItem('fj_bust', VERSION); } catch(e) { return; }
+  fetch(location.pathname, { cache:'no-store' }).then(r => r.text()).then(t => {
+    const m = t.match(/<meta name="build" content="([^"]+)">/);
+    if (m && m[1] !== VERSION) location.replace(location.pathname + '?v=' + encodeURIComponent(m[1]));
+  }).catch(() => {});
+})();
 
 // ══════════════════════════════════════════════════════════════
 // PACK LOADING
 // ══════════════════════════════════════════════════════════════
 const FALLBACK_MANIFEST = {
   packs: [
-    { id:'blank', name:'Start From Scratch', subtitle:'Empty list — add every species yourself', speciesCount:0, file:'pack-blank.json', status:'available' }
+    { id:'blank', name:'Start From Scratch', subtitle:'Empty list. Add every species yourself.', speciesCount:0, file:'pack-blank.json', status:'available' }
   ]
 };
 
@@ -1195,7 +1292,7 @@ async function renderPackList() {
         <div class="pack-emoji">📓</div>
         <div class="pack-info">
           <div class="pack-name">Start From Scratch</div>
-          <div class="pack-sub">Build your own list — add every species yourself</div>
+          <div class="pack-sub">Build your own list. Add every species yourself.</div>
         </div>
         <div class="pack-count">0</div>
       </div>`;
@@ -1252,19 +1349,36 @@ function loadPackFromFile(e) {
   e.target.value = '';
 }
 
+// Returning users keep a saved copy of their pack. When the repo has a newer
+// packVersion of the same pack, swap it in quietly. Sightings are untouched.
+async function refreshPack() {
+  if (!packMeta || !packMeta.id || packMeta.id === 'blank' || location.protocol === 'file:') return;
+  try {
+    const manifest = await loadManifest();
+    const entry = manifest && manifest.packs.find(p => p.id === packMeta.id && p.status === 'available');
+    if (!entry) return;
+    const pack = await (await fetch(entry.file, { cache:'no-cache' })).json();
+    if (!pack || !Array.isArray(pack.species) || !pack.species.length || !pack.packVersion || pack.packVersion === packMeta.packVersion) return;
+    SPECIES = pack.species;
+    packMeta = { id: pack.id, name: pack.name, subtitle: pack.subtitle || '', packVersion: pack.packVersion };
+    store(SK.pack, SPECIES); store(SK.packMeta, packMeta);
+    renderList(); renderCards(); updateCount();
+    toast(`${pack.name} pack updated`);
+  } catch(e) {}
+}
+
 // Install a pack — sightings are NOT touched
 function installPack(pack) {
   SPECIES  = pack.species || [];
-  packMeta = { id: pack.id, name: pack.name, subtitle: pack.subtitle || '' };
+  packMeta = { id: pack.id, name: pack.name, subtitle: pack.subtitle || '', packVersion: pack.packVersion || '' };
   store(SK.pack, SPECIES);
   store(SK.packMeta, packMeta);
-  seedTargets();
   showList();
   renderList();
   renderCards();
   updateCount();
   maybeShowGuide();
-  toast(SPECIES.length ? `${pack.name} loaded — ${SPECIES.length} species` : 'Blank list ready');
+  toast(SPECIES.length ? `${pack.name} loaded: ${SPECIES.length} species` : 'Blank list ready');
 }
 
 
@@ -1363,7 +1477,8 @@ function silFor(name) {
   if (exact) return exact;
   // Whole-word match. Substring matching is a trap: "Yellowlegs" contains
   // "owl" and "Nighthawk" contains "hawk".
-  const toks = new Set(String(name).toLowerCase().split(/[\s\-]+/));
+  const low = String(name).toLowerCase();
+  const toks = new Set(low.split(/[\s\-]+/).concat(low.split(/\s+/)));
   for (const [words, key] of SIL_RULES) {
     if (words.some(w => toks.has(w))) return key;
   }
@@ -1512,10 +1627,10 @@ function showDetail(name) {
   if (b.size || b.weight || b.wingspan || b.lifespan) {
     html += `<div class="section-label">Field Measurements</div>
       <div class="stats-grid">
-        <div class="stat-box"><div class="stat-label">Length</div><div class="stat-value">${b.size||'—'}</div></div>
-        <div class="stat-box"><div class="stat-label">Weight</div><div class="stat-value">${b.weight||'—'}</div></div>
-        <div class="stat-box"><div class="stat-label">Wingspan</div><div class="stat-value">${b.wingspan||'—'}</div></div>
-        <div class="stat-box"><div class="stat-label">Lifespan</div><div class="stat-value">${b.lifespan||'—'}</div></div>
+        <div class="stat-box"><div class="stat-label">Length</div><div class="stat-value">${b.size||'-'}</div></div>
+        <div class="stat-box"><div class="stat-label">Weight</div><div class="stat-value">${b.weight||'-'}</div></div>
+        <div class="stat-box"><div class="stat-label">Wingspan</div><div class="stat-value">${b.wingspan||'-'}</div></div>
+        <div class="stat-box"><div class="stat-label">Lifespan</div><div class="stat-value">${b.lifespan||'-'}</div></div>
       </div>`;
   }
   if (b.about) html += `<div class="section-label">Field Notes</div><div class="section-text">${b.about}</div>`;
@@ -1689,7 +1804,7 @@ function importData(e) {
       store(SK.sightings, SIGHTINGS);
       store(SK.custom, CUSTOM);
       store(SK.targets, Array.from(TARGETS));
-      store(SK.seeded, true);
+      store(SK.sampleNote, true);
       if (d.photos && typeof d.photos === 'object') {
         PHOTOS = d.photos;
         idbClear().then(() => Promise.all(Object.keys(PHOTOS).map(k => idbPut(k, PHOTOS[k])))).then(renderCards);
@@ -1698,7 +1813,7 @@ function importData(e) {
       renderCards();
       updateCount();
       const n = Object.values(SIGHTINGS).filter(s => s.seen).length;
-      toast(`Restored — ${n} sightings`);
+      toast(`Restored: ${n} sightings`);
     } catch(err) { toast("Couldn't read that backup."); }
   };
   reader.readAsText(file);
@@ -1772,7 +1887,8 @@ function registerServiceWorker() {
 
   if (SPECIES && packMeta) {
     // Returning user — go straight to their list
-    seedTargets();
+    maybeSampleNotice();
+    refreshPack();
     showList();
     renderList();
     renderCards();

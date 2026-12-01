@@ -1,0 +1,1963 @@
+[
+ {
+  "name": "Canada Goose",
+  "mono": true,
+  "male": "Black head and neck with a bold white chinstrap. Brown body, pale breast. Ganders are larger but plumage is identical.",
+  "female": "Identical to the male but noticeably smaller. She does the incubating while he stands guard nearby.",
+  "source": "account"
+ },
+ {
+  "name": "Mallard",
+  "mono": false,
+  "male": "Iridescent green head, yellow bill, chestnut breast set off by a white neck ring, grey body, curled black tail feathers.",
+  "female": "Mottled brown with an orange bill blotched in black. Both sexes show a blue speculum bordered in white.",
+  "source": "account"
+ },
+ {
+  "name": "Great Blue Heron",
+  "mono": true,
+  "male": "Slate-grey body, white face with a black plume trailing from the eye, a dagger-like yellow bill, and rusty thighs.",
+  "female": "Identical to the male in plumage, slightly smaller on average. Both sexes grow ornate chest plumes when breeding.",
+  "source": "account"
+ },
+ {
+  "name": "Ring-billed Gull",
+  "mono": true,
+  "male": "White head and body, pale grey back, and a yellow bill crossed by a neat black ring. Yellow legs.",
+  "female": "Identical to the male. Takes three years to reach full adult plumage, so mottled brown youngsters are common.",
+  "source": "account"
+ },
+ {
+  "name": "Killdeer",
+  "mono": true,
+  "male": "Brown above, white below, with two crisp black breast bands and a rusty rump that flashes in flight.",
+  "female": "Identical to the male. Both parents incubate and both perform the broken-wing distraction display.",
+  "source": "account"
+ },
+ {
+  "name": "Great Egret",
+  "mono": true,
+  "male": "All white with a heavy yellow bill and black legs and feet. Grows long, gauzy back plumes when breeding.",
+  "female": "Identical to the male. Both sexes display the trailing plumes during courtship.",
+  "source": "account"
+ },
+ {
+  "name": "Double-crested Cormorant",
+  "mono": true,
+  "male": "All black with a hooked bill and a patch of bare orange skin at the throat. Iridescent green sheen in good light.",
+  "female": "Identical to the male. The paired head tufts that give the bird its name are only briefly present in breeding season.",
+  "source": "account"
+ },
+ {
+  "name": "Wood Duck",
+  "mono": false,
+  "male": "Iridescent green and purple crested head with intricate white face striping, chestnut breast, and a red eye.",
+  "female": "Grey-brown with a distinctive white teardrop eye-ring on a grey face, and a white throat.",
+  "source": "account"
+ },
+ {
+  "name": "Ring-necked Duck",
+  "mono": false,
+  "male": "Glossy black head with a peaked crown, black back, grey sides with a white spur at the shoulder, and a white-ringed grey bill.",
+  "female": "Brown with a paler face, a white eye-ring, and the same distinctive bill pattern. Peaked head shape is diagnostic.",
+  "source": "account"
+ },
+ {
+  "name": "Blue-winged Teal",
+  "mono": false,
+  "male": "Slate-grey head with a bold white crescent in front of the eye, and a warm spotted brown body.",
+  "female": "Mottled brown with a pale patch at the base of the bill. Both sexes flash a chalky blue forewing in flight.",
+  "source": "account"
+ },
+ {
+  "name": "Bufflehead",
+  "mono": false,
+  "male": "Puffy black head with an enormous white wedge from eye to nape, glossed green and purple. Bright white body.",
+  "female": "Dusky grey-brown with a small, neat white cheek patch. Much smaller and plainer than the male.",
+  "source": "account"
+ },
+ {
+  "name": "Green Heron",
+  "mono": true,
+  "male": "Deep chestnut neck, dark iridescent green-blue back, a shaggy dark crown, and orange-yellow legs.",
+  "female": "Very similar to the male, typically a little duller with less intense leg color outside breeding season.",
+  "source": "account",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "American Herring Gull",
+  "mono": true,
+  "male": "White head and body, grey back, black wingtips with white spots, and a heavy yellow bill with a red spot near the tip.",
+  "female": "Identical to the male. Takes four years to mature, passing through a confusing series of mottled brown plumages.",
+  "source": "account"
+ },
+ {
+  "name": "Bonaparte's Gull",
+  "mono": true,
+  "male": "Small, dainty gull with pale gray back and black bill. Breeding: slate-black hood. Winter: white head with a dark ear spot; legs pinkish-red.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Bonaparte%27s_gull"
+ },
+ {
+  "name": "Lesser Scaup",
+  "mono": false,
+  "male": "Black head glossed purple, black breast, white sides, and a grey vermiculated back. Yellow eye.",
+  "female": "Dark brown with a crisp white patch at the base of the bill. Yellow eye and peaked crown.",
+  "source": "account"
+ },
+ {
+  "name": "Trumpeter Swan",
+  "mono": true,
+  "male": "All white with a black bill and black lores. Cobs are slightly larger than pens but otherwise identical.",
+  "female": "Identical plumage. The pen incubates while the cob defends the territory. Both give the resonant trumpet call.",
+  "source": "account"
+ },
+ {
+  "name": "Pied-billed Grebe",
+  "mono": true,
+  "male": "Brown overall with a black throat patch and a thick pale bill crossed by a black ring in breeding season.",
+  "female": "Identical to the male. Both lose the bill ring and throat patch in winter, becoming plain buffy brown.",
+  "source": "account"
+ },
+ {
+  "name": "Redhead",
+  "mono": false,
+  "male": "Rounded coppery-red head, black breast, and grey body: like a Canvasback but with a rounder head and a shorter blue-grey bill.",
+  "female": "Warm brown overall with a slightly paler face and a dark-tipped grey bill. Rounded head shape is the key.",
+  "source": "account"
+ },
+ {
+  "name": "Spotted Sandpiper",
+  "mono": true,
+  "male": "Bold dark spots on a white breast in summer; plain white below in winter. Constant bobbing motion and stiff, fluttery wingbeats.",
+  "female": "Same spotted plumage but often more heavily marked than the male. She mates with several males in a season.",
+  "source": "account",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Gadwall",
+  "mono": false,
+  "male": "Intricately patterned grey body, black rear end, and a small white speculum patch visible at rest.",
+  "female": "Mottled brown, very like a small female Mallard, but with an orange-sided bill and that white wing patch.",
+  "source": "account"
+ },
+ {
+  "name": "Hooded Merganser",
+  "mono": false,
+  "male": "Black head with a huge white fan-shaped crest, chestnut flanks, and bold black-and-white breast stripes.",
+  "female": "Grey-brown with a shaggy cinnamon crest. Subtle but unmistakable once you know the shape.",
+  "source": "account"
+ },
+ {
+  "name": "Lesser Yellowlegs",
+  "mono": true,
+  "male": "Slim wader on bright yellow legs with a straight, thin dark bill. Breeding: gray-brown back checked with black and white, streaked breast. Winter: plainer gray-brown.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Lesser_yellowlegs"
+ },
+ {
+  "name": "Northern Shoveler",
+  "mono": false,
+  "male": "Green head, white breast, chestnut flanks, and a huge black bill: a striking, almost cartoonish combination.",
+  "female": "Mottled brown with the same oversized bill, which is orange-tinged along the edges.",
+  "source": "account"
+ },
+ {
+  "name": "Red-breasted Merganser",
+  "mono": false,
+  "male": "Shaggy double crest, dark green head, white neck ring, and a speckled rusty breast.",
+  "female": "Grey-brown with a shaggy rufous head that blends gradually into the neck: no crisp border like the Common Merganser.",
+  "source": "account"
+ },
+ {
+  "name": "American Coot",
+  "mono": true,
+  "male": "Slate-grey to black body with a bright white chicken-like bill and a red eye. Greenish lobed feet.",
+  "female": "Identical to the male. Both sexes aggressively defend territory with charging, splashing displays.",
+  "source": "account"
+ },
+ {
+  "name": "Caspian Tern",
+  "mono": true,
+  "male": "Biggest tern: black cap, thick red-orange bill with a dark tip, pale gray back, black legs. Winter cap is streaked white at the forehead.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Caspian_tern"
+ },
+ {
+  "name": "Least Sandpiper",
+  "mono": true,
+  "male": "Tiny brownish sandpiper with yellowish legs and a short, fine dark bill. Breeding: brown with dark streaks above, white belly. Winter: grayer above.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Least_sandpiper",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "American Wigeon",
+  "mono": false,
+  "male": "Green swoosh behind the eye on a grey head, with a creamy-white crown: hence the old name 'baldpate'. Pinkish-brown breast.",
+  "female": "Warm grey-brown with a plain greyish head and a small blue-grey bill tipped in black.",
+  "source": "account"
+ },
+ {
+  "name": "Common Loon",
+  "mono": true,
+  "male": "Breeding: glossy black head, red eye, checkered black-and-white back, white necklace. Winter: plain gray-brown above, whitish throat.",
+  "female": "Same as male, slightly smaller.",
+  "source": "https://en.wikipedia.org/wiki/Common_loon"
+ },
+ {
+  "name": "Common Merganser",
+  "mono": false,
+  "male": "Clean white body, glossy dark green head with no crest, and a slender red bill.",
+  "female": "Grey body with a sharply demarcated rusty-cinnamon head, a shaggy crest, and a crisp white chin.",
+  "source": "account"
+ },
+ {
+  "name": "American White Pelican",
+  "mono": true,
+  "male": "Enormous white bird with black flight feathers and a huge orange bill and pouch. Grows a strange horn on the bill when breeding.",
+  "female": "Identical to the male, including the breeding bill horn, which is shed after eggs are laid.",
+  "source": "account"
+ },
+ {
+  "name": "Common Goldeneye",
+  "mono": false,
+  "male": "Glossy green-black head with a round white spot before the eye, bright white body, and a striking golden eye.",
+  "female": "Chocolate-brown head with a grey body and a dark bill usually tipped in yellow. Golden eye.",
+  "source": "account"
+ },
+ {
+  "name": "Horned Grebe",
+  "mono": true,
+  "male": "Breeding: black head with golden \"horns\" behind the eye, chestnut neck and flanks. Winter: crisp black cap and back, white cheeks and neck.",
+  "female": "Same as male, a little duller and smaller.",
+  "source": "https://en.wikipedia.org/wiki/Horned_grebe"
+ },
+ {
+  "name": "Northern Pintail",
+  "mono": false,
+  "male": "Chocolate-brown head, a white breast stripe running up the neck, grey body, and long black central tail feathers.",
+  "female": "Mottled buff-brown, plainer than most female ducks, with a slender neck and grey bill. Elegant even in drab plumage.",
+  "source": "account"
+ },
+ {
+  "name": "Ruddy Duck",
+  "mono": false,
+  "male": "Breeding: bright chestnut body, black cap, bold white cheek, and an electric sky-blue bill. Tail often cocked straight up.",
+  "female": "Grey-brown with a dark cap and a single dark line crossing the pale cheek. Also cocks the stiff tail.",
+  "source": "account"
+ },
+ {
+  "name": "Sandhill Crane",
+  "mono": true,
+  "male": "Tall grey body, bright red crown of bare skin, and a bustle of drooping feathers over the rump. Often stained rusty from preening with iron-rich mud.",
+  "female": "Identical to the male. Pairs mate for life and perform elaborate leaping courtship dances together.",
+  "source": "account"
+ },
+ {
+  "name": "Semipalmated Sandpiper",
+  "mono": true,
+  "male": "Small gray-brown sandpiper with black legs and a short, stout, straight bill. White below.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Semipalmated_sandpiper"
+ },
+ {
+  "name": "Solitary Sandpiper",
+  "mono": true,
+  "male": "Dark olive-brown back speckled white, white eye-ring, dark rump and center tail, greenish legs. Bobs as it feeds alone.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Solitary_sandpiper",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "American Black Duck",
+  "mono": false,
+  "male": "Very dark sooty-brown body contrasting with a paler grey-brown head. Olive-yellow bill. Violet speculum without white borders.",
+  "female": "Similar to the male but with a duller olive bill. In flight both sexes flash brilliant white wing linings against the dark body.",
+  "source": "account"
+ },
+ {
+  "name": "Common Tern",
+  "mono": true,
+  "male": "Pale gray above with a black cap and slim pointed red bill tipped black, orange-red legs. Winter: white forehead, mostly dark bill.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Common_tern"
+ },
+ {
+  "name": "Dunlin",
+  "mono": true,
+  "male": "Breeding: rusty back and a big black belly patch. Winter: plain gray-brown above, white below. Long bill droops at the tip.",
+  "female": "Same as male; her bill averages a bit longer.",
+  "source": "https://en.wikipedia.org/wiki/Dunlin",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Greater Yellowlegs",
+  "mono": true,
+  "male": "Tall wader on long yellow legs with a long, slightly upturned dark bill. Gray-brown above, streaked neck and breast, white rump in flight.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Greater_yellowlegs",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Green-winged Teal",
+  "mono": false,
+  "male": "Chestnut head with a sweeping iridescent green patch from the eye to the nape, a vertical white bar on the side, and a spotted breast.",
+  "female": "Mottled brown and easy to overlook, but the tiny size and bright green speculum give her away.",
+  "source": "account"
+ },
+ {
+  "name": "Canvasback",
+  "mono": false,
+  "male": "Chestnut-red head, black breast, and a strikingly pale white-grey body that gleams at distance.",
+  "female": "Soft brown head and breast with a pale grey body. The distinctive sloped head profile identifies her at any range.",
+  "source": "account"
+ },
+ {
+  "name": "Pectoral Sandpiper",
+  "mono": true,
+  "male": "Brown-streaked breast that ends in a sharp line against the white belly, yellowish legs, brown back.",
+  "female": "Same plumage as male; noticeably smaller.",
+  "source": "https://en.wikipedia.org/wiki/Pectoral_sandpiper",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Semipalmated Plover",
+  "mono": true,
+  "male": "Small brown plover with one black breast band, white forehead, black mask, orange legs and a stubby orange bill tipped black.",
+  "female": "Same as male; band and mask can look browner.",
+  "source": "https://en.wikipedia.org/wiki/Semipalmated_plover",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Common Gallinule",
+  "mono": true,
+  "male": "Dark slate body with a white stripe along the flank, white under the tail, red forehead shield and a yellow-tipped red bill.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Common_gallinule",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Black-necked Stilt",
+  "mono": true,
+  "male": "Crisp black above, white below, needle bill and very long pink-red legs. Back has a greenish gloss.",
+  "female": "Same pattern; back can show a brownish tinge instead of the gloss.",
+  "source": "https://en.wikipedia.org/wiki/Black-necked_stilt"
+ },
+ {
+  "name": "Great Black-backed Gull",
+  "mono": true,
+  "male": "Biggest gull: black back and wings, white head and body, pale pink legs, heavy yellow bill with a red spot.",
+  "female": "Same as male, smaller.",
+  "source": "https://en.wikipedia.org/wiki/Great_black-backed_gull",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Greater Scaup",
+  "mono": false,
+  "male": "Glossy green-black head, black breast and tail, pale gray back, white sides, blue-gray bill. Rounder head than Lesser Scaup.",
+  "female": "Chocolate brown with a broad white patch around the base of the bill.",
+  "source": "https://en.wikipedia.org/wiki/Greater_scaup"
+ },
+ {
+  "name": "Tundra Swan",
+  "mono": true,
+  "male": "All white with a black bill, usually showing a small yellow teardrop at the base in front of the eye.",
+  "female": "Identical to the male, slightly smaller. Pairs mate for life and migrate as family groups.",
+  "source": "account"
+ },
+ {
+  "name": "American Woodcock",
+  "mono": true,
+  "male": "Plump, short-legged woodland shorebird with a very long bill, eyes set high on the head, and leaf-litter brown, gray and black mottling.",
+  "female": "Same plumage as male; larger with a longer bill.",
+  "source": "https://en.wikipedia.org/wiki/American_woodcock",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Baird's Sandpiper",
+  "mono": true,
+  "male": "Buffy, scaly-backed sandpiper with black legs, buff-streaked breast and long wings that reach past the tail.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Baird%27s_sandpiper",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Forster's Tern",
+  "mono": true,
+  "male": "Breeding: black cap, pale gray back with frosty-white wingtips, orange bill tipped black, orange legs. Winter: white head with a black eye mask.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Forster%27s_tern",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Mute Swan",
+  "mono": true,
+  "male": "All-white swan with an orange bill and a black knob at its base, often holds its neck in an S-curve.",
+  "female": "Same, but smaller with a smaller knob. Hard to tell apart unless side by side.",
+  "source": "https://en.wikipedia.org/wiki/Mute_swan"
+ },
+ {
+  "name": "Sanderling",
+  "mono": true,
+  "male": "Winter: almost white, pale gray above with a dark shoulder mark, black bill and legs. Breeding: rusty head and breast. Runs the wave line.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Sanderling",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Short-billed Dowitcher",
+  "mono": true,
+  "male": "Chunky, long-billed shorebird that feeds like a sewing machine. Breeding: rusty-orange below, dark back. Winter: plain gray. White wedge up the back in flight.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Short-billed_dowitcher",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Stilt Sandpiper",
+  "mono": true,
+  "male": "Long greenish legs and a long, slightly drooped bill. Breeding: barred underparts and a rusty ear patch. Winter: gray above, white eyebrow.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Stilt_sandpiper",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Wilson's Snipe",
+  "mono": true,
+  "male": "Stocky, very long-billed, with a striped head and a brown back laced with buff stripes. Freezes in the grass.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Wilson%27s_snipe",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "American Golden-Plover",
+  "mono": true,
+  "male": "Breeding: solid black face, neck and belly framed by a white stripe, gold-speckled back. Winter: plain gray-brown with a pale eyebrow.",
+  "female": "Same pattern; breeding females show patchier black mixed with white.",
+  "source": "https://en.wikipedia.org/wiki/American_golden_plover",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Black Scoter",
+  "mono": false,
+  "male": "All-black sea duck with a bulging yellow-orange knob on the bill.",
+  "female": "Dark brown with pale gray-brown cheeks and a dark cap; dark bill.",
+  "source": "https://en.wikipedia.org/wiki/Black_scoter"
+ },
+ {
+  "name": "Black-crowned Night Heron",
+  "mono": true,
+  "male": "Stocky heron: black cap and back, gray wings, white below, red eye, white head plumes, yellow legs (pinker when breeding).",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Black-crowned_night_heron"
+ },
+ {
+  "name": "Lesser Black-backed Gull",
+  "mono": true,
+  "male": "Dark slate-gray back, white head (streaked in winter), yellow bill with a red spot, yellow legs.",
+  "female": "Same as male, smaller.",
+  "source": "https://en.wikipedia.org/wiki/Lesser_black-backed_gull",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Little Blue Heron",
+  "mono": true,
+  "male": "Slate-blue body with a purple-maroon head and neck, two-toned blue-gray bill with a dark tip, greenish legs.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Little_blue_heron"
+ },
+ {
+  "name": "Snowy Egret",
+  "mono": true,
+  "male": "All white with a slender black bill, black legs, and vivid yellow feet. Wispy recurved plumes when breeding.",
+  "female": "Identical to the male, including the yellow feet and delicate breeding plumes.",
+  "source": "account"
+ },
+ {
+  "name": "Virginia Rail",
+  "mono": true,
+  "male": "Chicken-shaped marsh bird with a long reddish bill, gray cheeks, rusty breast and black-and-white barred flanks.",
+  "female": "Same as male, slightly smaller.",
+  "source": "https://en.wikipedia.org/wiki/Virginia_rail"
+ },
+ {
+  "name": "American Avocet",
+  "mono": true,
+  "male": "Black-and-white wings and back, long blue-gray legs, thin upturned bill. Breeding: cinnamon-orange head and neck. Winter: head and neck pale gray.",
+  "female": "Same as male; her bill curves up more sharply.",
+  "source": "https://en.wikipedia.org/wiki/American_avocet",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "American Bittern",
+  "mono": true,
+  "male": "Streaky brown heron with a black stripe down the side of the neck, yellow bill, freezes with bill pointed skyward.",
+  "female": "Same as male; the black neck patch is smaller. Not a reliable field difference.",
+  "source": "https://en.wikipedia.org/wiki/American_bittern"
+ },
+ {
+  "name": "Black Tern",
+  "mono": true,
+  "male": "Breeding: black head and body, smoky-gray wings and tail, white under the tail. Late summer birds turn patchy, then white below with a dark cap and ear spot.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Black_tern",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Black-bellied Plover",
+  "mono": true,
+  "male": "Breeding: black face and belly edged in white, silver-spangled back, white under the tail. Winter: plain gray, speckled breast. Black armpits in flight.",
+  "female": "Same pattern; breeding females are often patchier, with brown and white mixed into the black.",
+  "source": "https://en.wikipedia.org/wiki/Grey_plover",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Buff-breasted Sandpiper",
+  "mono": true,
+  "male": "Warm buff face and underparts, scaly brown back, short dark bill, bright yellow legs, large dark eye on a plain face.",
+  "female": "Same as male, smaller.",
+  "source": "https://en.wikipedia.org/wiki/Buff-breasted_sandpiper",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Cackling Goose",
+  "mono": true,
+  "male": "A Canada Goose shrunk down: black neck, white chinstrap, brown body, but a stubby bill and short neck.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Cackling_goose"
+ },
+ {
+  "name": "Franklin's Gull",
+  "mono": true,
+  "male": "Dark gray back, black wingtips set off by a white band. Breeding: black hood, red bill, bold white eye crescents. Winter: half-hood on the back of the head.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Franklin%27s_gull",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Glaucous Gull",
+  "mono": true,
+  "male": "Huge, very pale gull with no black anywhere in the wings, pale gray back and a heavy yellow bill.",
+  "female": "Same as male, smaller.",
+  "source": "https://en.wikipedia.org/wiki/Glaucous_gull",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Glossy Ibis",
+  "mono": true,
+  "male": "Long downcurved bill, dark chestnut body with green-purple gloss on the wings. Breeding: thin pale blue line around the bare face.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Glossy_ibis",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Greater White-fronted Goose",
+  "mono": true,
+  "male": "Gray-brown goose with a white blaze at the base of a pink-orange bill, black bars on the belly, orange legs.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Greater_white-fronted_goose"
+ },
+ {
+  "name": "Harlequin Duck",
+  "mono": false,
+  "male": "Slate-blue with chestnut flanks and bold white spots and stripes outlined in black on the head and body.",
+  "female": "Dusky brown with two or three white spots on the side of the head.",
+  "source": "https://en.wikipedia.org/wiki/Harlequin_duck"
+ },
+ {
+  "name": "Iceland Gull",
+  "mono": true,
+  "male": "Pale gray back, wingtips white to gray with no solid black, small rounded head, yellow bill.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Iceland_gull",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Least Bittern",
+  "mono": false,
+  "male": "Tiny heron with a glossy greenish-black crown and back, buff neck and big buff wing patches, yellow eye.",
+  "female": "Same pattern but the crown and back are brown instead of black.",
+  "source": "https://en.wikipedia.org/wiki/Least_bittern"
+ },
+ {
+  "name": "Little Gull",
+  "mono": true,
+  "male": "Smallest gull: pale gray above with no black on the upper wing, dark underwings. Breeding: black hood, red legs. Winter: dark cap and ear spot.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Little_gull",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Long-billed Dowitcher",
+  "mono": true,
+  "male": "Chunky, very long-billed wader. Breeding: rusty from face to belly, barred flanks. Winter: plain gray with a gray breast. White wedge up the back in flight.",
+  "female": "Same as male; slightly longer bill.",
+  "source": "https://en.wikipedia.org/wiki/Long-billed_dowitcher"
+ },
+ {
+  "name": "Long-tailed Duck",
+  "mono": false,
+  "male": "Long needle tail, pink band on a dark bill. Winter: mostly white with a dark cheek patch and dark breast. Summer: dark head with a pale face patch.",
+  "female": "Shorter tail, brown back, gray bill. Winter: white face with a dark crown and cheek smudge.",
+  "source": "https://en.wikipedia.org/wiki/Long-tailed_duck"
+ },
+ {
+  "name": "Marbled Godwit",
+  "mono": true,
+  "male": "Large cinnamon-buff shorebird with a very long, slightly upturned pink bill tipped dark, barred breast and cinnamon wing linings.",
+  "female": "Same as male, larger with a longer bill.",
+  "source": "https://en.wikipedia.org/wiki/Marbled_godwit",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Red Knot",
+  "mono": true,
+  "male": "Chunky, short-legged sandpiper. Breeding: brick-red face and breast, gray-checkered back. Winter: plain pale gray.",
+  "female": "Same as male, slightly paler in breeding plumage.",
+  "source": "https://en.wikipedia.org/wiki/Red_knot",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Red-necked Grebe",
+  "mono": true,
+  "male": "Breeding: black cap, pale gray cheeks, rusty-red neck, yellow base to a dagger bill. Winter: dusky gray neck, less contrast.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Red-necked_grebe"
+ },
+ {
+  "name": "Red-necked Phalarope",
+  "mono": false,
+  "male": "Breeding: gray back with buff stripes, dark face, white throat, rusty neck, but all duller than the female. Winter: gray above, white below, black eye patch.",
+  "female": "The brighter one: dark gray head, bold white throat, rich chestnut neck. Winter: same as male.",
+  "source": "https://en.wikipedia.org/wiki/Red-necked_phalarope"
+ },
+ {
+  "name": "Red-throated Loon",
+  "mono": true,
+  "male": "Slim loon that holds its thin bill tilted up. Breeding: plain gray head, dark red throat patch. Winter: pale face and neck, back finely speckled white.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Red-throated_loon"
+ },
+ {
+  "name": "Ross's Goose",
+  "mono": true,
+  "male": "Small white goose with black wingtips, a round head and a stubby pink bill with no black \"grin\" line.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Ross%27s_goose",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Ruddy Turnstone",
+  "mono": true,
+  "male": "Stocky, orange-legged shorebird with a calico back. Breeding: rusty-and-black back, black-and-white harlequin face, black bib. Winter: browner, duller bib.",
+  "female": "Same pattern; a bit duller with a browner head.",
+  "source": "https://en.wikipedia.org/wiki/Ruddy_turnstone",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Snow Goose",
+  "mono": true,
+  "male": "White morph: all white with black wingtips and a pink bill with a dark 'grinning patch'. Blue morph: dark grey-brown body with a white head.",
+  "female": "Identical to the male in both morphs, slightly smaller on average.",
+  "source": "account"
+ },
+ {
+  "name": "Surf Scoter",
+  "mono": false,
+  "male": "Black sea duck with white patches on the forehead and nape and a big orange, white and black bill.",
+  "female": "Brown with two pale patches on the side of the face and a dark bill.",
+  "source": "https://en.wikipedia.org/wiki/Surf_scoter"
+ },
+ {
+  "name": "White-rumped Sandpiper",
+  "mono": true,
+  "male": "Long-winged peep whose wingtips reach past the tail, streaked flanks, and a clean white rump band in flight. Winter: gray.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/White-rumped_sandpiper"
+ },
+ {
+  "name": "White-winged Scoter",
+  "mono": false,
+  "male": "Black sea duck with a white comma around the eye, a white wing patch and an orange bill with a dark knob.",
+  "female": "Brown with two pale face patches; shows the same white wing patch.",
+  "source": "https://en.wikipedia.org/wiki/White-winged_scoter"
+ },
+ {
+  "name": "Willet",
+  "mono": true,
+  "male": "Big, plain gray-brown shorebird with a thick straight bill and gray legs; flashes a bold black-and-white wing pattern in flight.",
+  "female": "Same as male, slightly larger.",
+  "source": "https://en.wikipedia.org/wiki/Willet"
+ },
+ {
+  "name": "Wilson's Phalarope",
+  "mono": false,
+  "male": "Breeding: plainer brown-gray with only a faint neck wash. Needle-thin bill, spins on the water. Winter: pale gray above, white below.",
+  "female": "The brighter one: gray crown, black stripe through the eye and down the neck, rich chestnut neck sides. Winter: same as male.",
+  "source": "https://en.wikipedia.org/wiki/Wilson%27s_phalarope"
+ },
+ {
+  "name": "Turkey Vulture",
+  "mono": true,
+  "male": "All dark brown-black with a bare red head and silvery flight feathers below. Holds wings in a shallow V and rocks side to side.",
+  "female": "Identical to the male. Sexes cannot be told apart in the field.",
+  "source": "account"
+ },
+ {
+  "name": "Bald Eagle",
+  "mono": true,
+  "male": "Unmistakable: white head and tail, dark brown body, and a massive yellow bill.",
+  "female": "Identical in plumage; females are about a quarter larger.",
+  "source": "account"
+ },
+ {
+  "name": "Red-tailed Hawk",
+  "mono": true,
+  "male": "Brown above, pale below with a dark belly band, and a brick-red tail. Extremely variable across its range.",
+  "female": "Identical plumage, larger and heavier. The red tail is diagnostic in adults of both sexes.",
+  "source": "account"
+ },
+ {
+  "name": "Osprey",
+  "mono": true,
+  "male": "Dark brown above, white below, with a white head crossed by a broad dark eye stripe. Wings crooked at the wrist in flight.",
+  "female": "Very similar, but usually with a heavier brown 'necklace' of streaking across the breast. Larger than the male.",
+  "source": "account",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Red-shouldered Hawk",
+  "mono": true,
+  "male": "Rufous-barred underparts, rusty shoulder patches, and a boldly black-and-white banded tail. Pale crescent 'windows' near the wingtips in flight.",
+  "female": "Identical plumage, larger. The translucent wing crescents are the best flight mark for both sexes.",
+  "source": "account"
+ },
+ {
+  "name": "Cooper's Hawk",
+  "mono": true,
+  "male": "Blue-grey above, rusty-barred below, with a dark cap contrasting with a paler nape, and a long rounded tail.",
+  "female": "Same pattern, browner-backed, and substantially larger: approaching crow size.",
+  "source": "account",
+  "note": "sexes differ mainly in size"
+ },
+ {
+  "name": "American Kestrel",
+  "mono": false,
+  "male": "Rusty back and tail, blue-grey wings, a rufous crown, and two bold black 'sideburn' stripes on a white face.",
+  "female": "Rusty-brown wings as well as back, all finely barred, with streaked underparts. Same facial pattern.",
+  "source": "account"
+ },
+ {
+  "name": "Eastern Screech-Owl",
+  "mono": true,
+  "male": "Small, stocky, with prominent ear tufts and yellow eyes. Bark-patterned grey or rusty red plumage.",
+  "female": "Identical plumage, slightly larger. The whinnying, descending call is unmistakable at night.",
+  "source": "account"
+ },
+ {
+  "name": "Northern Harrier",
+  "mono": false,
+  "male": "Pale grey above, white below, with black wingtips: the 'grey ghost'. Bold white rump patch.",
+  "female": "Brown above and streaky buff below, much bigger and browner than the male. Same white rump.",
+  "source": "account"
+ },
+ {
+  "name": "Black Vulture",
+  "mono": true,
+  "male": "All black with a bare grey wrinkled head, short square tail, and white patches at the wingtips. Flaps often, in quick shallow beats.",
+  "female": "Identical to the male. Highly social; roosts and forages in family groups.",
+  "source": "account"
+ },
+ {
+  "name": "Barred Owl",
+  "mono": true,
+  "male": "Mottled grey-brown with horizontal barring on the chest and vertical streaks on the belly. Dark eyes and no ear tufts.",
+  "female": "Identical to the male, slightly larger. Both call year-round, often in raucous duets.",
+  "source": "account"
+ },
+ {
+  "name": "Broad-winged Hawk",
+  "mono": true,
+  "male": "Compact brown hawk with rusty barring on the breast and a tail crossed by broad black-and-white bands.",
+  "female": "Identical to the male. Both are far more often heard, a thin, plaintive whistle, than seen in summer.",
+  "source": "account"
+ },
+ {
+  "name": "Rough-legged Hawk",
+  "mono": true,
+  "male": "Arctic hawk with feathered legs, a dark wrist patch on pale underwings and a white tail base with a dark band. Light and dark morphs.",
+  "female": "Similar; light females usually show a solid dark belly band. Varies too much to call one way.",
+  "source": "https://en.wikipedia.org/wiki/Rough-legged_buzzard",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Sharp-shinned Hawk",
+  "mono": true,
+  "male": "Blue-grey above, finely rusty-barred below, with a small head, thin legs, and a square-tipped tail. Red eye when adult.",
+  "female": "Same pattern but noticeably larger: a big female approaches a small male Cooper's Hawk in size.",
+  "source": "account",
+  "note": "sexes differ mainly in size"
+ },
+ {
+  "name": "Short-eared Owl",
+  "mono": true,
+  "male": "Buffy, streaked owl of open fields, pale face disk with black around yellow eyes, floppy moth-like flight at dusk.",
+  "female": "Same pattern, larger and often warmer buff.",
+  "source": "https://en.wikipedia.org/wiki/Short-eared_owl",
+  "note": "no plumage sex note in source"
+ },
+ {
+  "name": "Great Horned Owl",
+  "mono": true,
+  "male": "Big, barrel-shaped, mottled grey-brown with prominent ear tufts, a white throat bib, and huge yellow eyes.",
+  "female": "Identical in plumage but larger. She has the deeper body but he has the deeper hoot.",
+  "source": "account"
+ },
+ {
+  "name": "Merlin",
+  "mono": false,
+  "male": "Small, dark falcon: slate blue-gray back, streaked buff-orange underparts, banded tail, faint mustache.",
+  "female": "Brown back, heavier brown streaking on a pale buff breast, bigger.",
+  "source": "https://en.wikipedia.org/wiki/Merlin_(bird)"
+ },
+ {
+  "name": "Northern Saw-whet Owl",
+  "mono": true,
+  "male": "Tiny earless owl with a big round head, white-streaked face, yellow eyes, brown back dotted white, streaky reddish breast.",
+  "female": "Same as male, larger.",
+  "source": "https://en.wikipedia.org/wiki/Northern_saw-whet_owl"
+ },
+ {
+  "name": "Peregrine Falcon",
+  "mono": true,
+  "male": "Slate-grey above, barred white below, with a heavy black 'helmet' and moustache mark. Long pointed wings.",
+  "female": "Identical plumage, up to a third larger than the male.",
+  "source": "account"
+ },
+ {
+  "name": "Snowy Owl",
+  "mono": false,
+  "male": "Big white owl with yellow eyes; mostly pure white with few dark marks.",
+  "female": "Much more heavily barred and spotted with dark brown.",
+  "source": "https://en.wikipedia.org/wiki/Snowy_owl"
+ },
+ {
+  "name": "Red-bellied Woodpecker",
+  "mono": false,
+  "male": "Boldly black-and-white barred back with red running from the bill all the way over the crown to the nape.",
+  "female": "Same zebra back, but red only on the nape: the crown is grey. This is the easiest way to sex them.",
+  "source": "account"
+ },
+ {
+  "name": "Downy Woodpecker",
+  "mono": false,
+  "male": "Black and white with a white back stripe, a small stubby bill, and a red patch on the back of the head.",
+  "female": "Identical but with no red at all on the head. Otherwise inseparable from the male.",
+  "source": "account"
+ },
+ {
+  "name": "Northern Flicker",
+  "mono": false,
+  "male": "Brown with black barring, a black bib, a spotted belly, and a black moustache stripe. Red nape crescent in the East.",
+  "female": "Identical, but with no moustache stripe: an easy sex mark.",
+  "source": "account"
+ },
+ {
+  "name": "Hairy Woodpecker",
+  "mono": false,
+  "male": "Black and white with a white back stripe and a long, chisel-like bill. Red patch on the back of the head.",
+  "female": "Same pattern, no red on the head. Size and bill length separate her from a female Downy.",
+  "source": "account"
+ },
+ {
+  "name": "Red-headed Woodpecker",
+  "mono": true,
+  "male": "Unmistakable: an entirely crimson head, snow-white underparts, and black wings with huge white patches.",
+  "female": "Identical to the male. Juveniles have brown heads and are often mistaken for a different species.",
+  "source": "account",
+  "note": "female plumage identical"
+ },
+ {
+  "name": "Pileated Woodpecker",
+  "mono": false,
+  "male": "Huge black bird with a flaming red crest, a white neck stripe, and a red moustache stripe.",
+  "female": "Same, but the forecrown is grey-black rather than red, and she has no red moustache.",
+  "source": "account"
+ },
+ {
+  "name": "Yellow-bellied Sapsucker",
+  "mono": false,
+  "male": "Black-and-white barred back, long white wing stripe, red forehead and a red throat inside a black bib.",
+  "female": "Same, but the throat is white and the red cap can be smaller.",
+  "source": "https://en.wikipedia.org/wiki/Yellow-bellied_sapsucker"
+ },
+ {
+  "name": "American Robin",
+  "mono": false,
+  "male": "Dark grey-black head and back, brick-orange breast, white eye-arcs, and a yellow bill.",
+  "female": "Paler and browner overall, with a duller orange breast and a greyer head. Obvious when a pair is side by side.",
+  "source": "account"
+ },
+ {
+  "name": "Northern Cardinal",
+  "mono": false,
+  "male": "Brilliant scarlet all over, with a black face mask and throat, a tall crest, and a heavy orange-red bill.",
+  "female": "Warm buff-brown with red edging on the crest, wings and tail, and the same orange bill and dark face.",
+  "source": "account"
+ },
+ {
+  "name": "Blue Jay",
+  "mono": true,
+  "male": "Brilliant blue above with a black necklace, white wingbars and tail corners, and a bold crest. The blue is structural, not pigment.",
+  "female": "Identical to the male. Sexes cannot be reliably told apart in the field.",
+  "source": "account"
+ },
+ {
+  "name": "Red-winged Blackbird",
+  "mono": false,
+  "male": "Glossy black with brilliant red-and-yellow shoulder epaulettes, flared in display and hidden when not.",
+  "female": "Heavily streaked dark brown and buff with a pale eyebrow: looks like a large, dark sparrow.",
+  "source": "account"
+ },
+ {
+  "name": "American Goldfinch",
+  "mono": false,
+  "male": "Summer: brilliant canary-yellow with a black cap, black wings, and white wingbars. Winter: drab olive-buff.",
+  "female": "Duller yellow-olive with no black cap; in winter, plain buffy-grey.",
+  "source": "account"
+ },
+ {
+  "name": "Song Sparrow",
+  "mono": true,
+  "male": "Streaky brown above and below, with the breast streaks converging into a bold central spot. Rusty crown stripes.",
+  "female": "Identical to the male. Both are best identified by the central breast spot and the pumping tail in flight.",
+  "source": "account"
+ },
+ {
+  "name": "Gray Catbird",
+  "mono": true,
+  "male": "Uniform slate-grey with a black cap and a chestnut patch beneath the tail.",
+  "female": "Identical to the male. Neither sex can be told apart in the field.",
+  "source": "account"
+ },
+ {
+  "name": "Mourning Dove",
+  "mono": true,
+  "male": "Slender and long-tailed, soft pinkish-buff, with black spots on the wings and a small round head.",
+  "female": "Nearly identical, marginally duller and browner with less neck iridescence.",
+  "source": "account"
+ },
+ {
+  "name": "Northern Yellow Warbler",
+  "mono": false,
+  "male": "Brilliant egg-yolk yellow all over, with rusty-red streaks down the breast and large dark eyes on a plain face.",
+  "female": "Plain yellow with little or no streaking and a slightly greenish wash above.",
+  "source": "account"
+ },
+ {
+  "name": "Baltimore Oriole",
+  "mono": false,
+  "male": "Flaming orange body with a solid black hood, black wings with a white bar, and an orange-and-black tail.",
+  "female": "Yellow-orange below and olive-brown above, with two white wingbars. Older females can be quite orange.",
+  "source": "account"
+ },
+ {
+  "name": "Tree Swallow",
+  "mono": true,
+  "male": "Iridescent blue-green above, clean white below, with a sharp line through the eye. Dazzling in sunlight.",
+  "female": "Similar but often duller and browner: first-year females can be almost entirely brown above.",
+  "source": "account",
+  "note": "adult females similar; young females browner"
+ },
+ {
+  "name": "Common Grackle",
+  "mono": false,
+  "male": "Iridescent bronze body with a glossy blue-purple head, pale yellow eyes, and a long keel-shaped tail.",
+  "female": "Duller and browner with less iridescence and a shorter, less keeled tail.",
+  "source": "account"
+ },
+ {
+  "name": "Brown-headed Cowbird",
+  "mono": false,
+  "male": "Glossy green-black body with a distinctly brown head and a stout conical bill.",
+  "female": "Uniform dull grey-brown with faint streaking and a pale throat: remarkably featureless.",
+  "source": "account"
+ },
+ {
+  "name": "Tufted Titmouse",
+  "mono": true,
+  "male": "Soft grey above, white below with rusty flanks, a pointed grey crest, and a black patch above the bill.",
+  "female": "Identical to the male. Young often stay with the parents through the winter.",
+  "source": "account"
+ },
+ {
+  "name": "White-breasted Nuthatch",
+  "mono": true,
+  "male": "Blue-grey above, white face and breast, a black cap, and rusty undertail. Stubby tail, long bill.",
+  "female": "Often identical to the male; some females show a grayer cap.",
+  "source": "account"
+ },
+ {
+  "name": "American Crow",
+  "mono": true,
+  "male": "Entirely glossy black with a heavy bill and a fan-shaped tail. Iridescent purple sheen in good light.",
+  "female": "Identical to the male. Young from previous years often stay to help raise the next brood.",
+  "source": "account"
+ },
+ {
+  "name": "Dark-eyed Junco",
+  "mono": false,
+  "male": "Eastern form: slate-grey hood, back and breast with a clean white belly, a pink bill, and white outer tail feathers that flash in flight.",
+  "female": "Similar but browner and paler grey, with the same pink bill and white tail flashes.",
+  "source": "account"
+ },
+ {
+  "name": "European Starling",
+  "mono": true,
+  "male": "Winter: blackish and covered in white spots, with a dark bill. Summer: glossy iridescent green-purple with a bright yellow bill.",
+  "female": "Same seasonal changes, slightly less glossy. In breeding condition his bill base is blue, hers is pink.",
+  "source": "account",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "House Sparrow",
+  "mono": false,
+  "male": "Grey crown, chestnut nape, black bib, white cheek, and a streaked brown back. Bib size signals dominance.",
+  "female": "Plain dusty brown, streaked above, with a buff eyebrow behind the eye and no bib at all.",
+  "source": "account"
+ },
+ {
+  "name": "Common Yellowthroat",
+  "mono": false,
+  "male": "Olive above with a bright yellow throat and a bold black bandit's mask edged in white above.",
+  "female": "Olive with a yellow throat and no mask at all: plainer, and easy to puzzle over.",
+  "source": "account"
+ },
+ {
+  "name": "White-throated Sparrow",
+  "mono": true,
+  "male": "Bold black-and-white striped crown, a crisp white throat patch, and a bright yellow spot between eye and bill.",
+  "female": "Same pattern; the tan-striped morph is duller in both sexes, so morph matters more than sex.",
+  "source": "account",
+  "note": "differences are by morph, not sex"
+ },
+ {
+  "name": "Barn Swallow",
+  "mono": true,
+  "male": "Deep steel-blue above, rusty-orange throat, buff underparts, and a long deeply forked tail with white spots.",
+  "female": "Same pattern but with shorter tail streamers and paler underparts. Males with the longest tails get the best mates.",
+  "source": "account",
+  "note": "tail length and color differences are hard to judge in one photo, treated as one photo"
+ },
+ {
+  "name": "Northern House Wren",
+  "mono": true,
+  "male": "Small, plain grey-brown with fine barring on the wings and tail, a faint eyebrow, and a frequently cocked tail.",
+  "female": "Identical to the male. She picks one of his dummy nests and finishes it herself.",
+  "source": "account"
+ },
+ {
+  "name": "Eastern Wood-Pewee",
+  "mono": true,
+  "male": "Plain gray-olive flycatcher with two pale wing bars, no eye-ring, dusky breast sides and a two-toned bill. Says \"pee-a-wee.\"",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Eastern_wood-pewee"
+ },
+ {
+  "name": "House Finch",
+  "mono": false,
+  "male": "Rosy-red head, breast and rump with a brown streaked back. Red intensity depends on diet: redder males are healthier.",
+  "female": "Plain grey-brown with blurry streaking below and no distinct face pattern at all.",
+  "source": "account"
+ },
+ {
+  "name": "Red-eyed Vireo",
+  "mono": true,
+  "male": "Olive-green above, white below, with a grey crown, a bold white eyebrow bordered in black, and a red eye.",
+  "female": "Identical to the male. The red iris looks dark in poor light and takes a year to develop.",
+  "source": "account"
+ },
+ {
+  "name": "Yellow-rumped Warbler",
+  "mono": false,
+  "male": "Blue-grey with black streaking, a yellow crown, yellow side patches, and a bright yellow rump. Eastern birds have a white throat.",
+  "female": "Browner and duller but with the same four yellow patches: crown, sides, and rump.",
+  "source": "account"
+ },
+ {
+  "name": "Carolina Wren",
+  "mono": true,
+  "male": "Rich rufous above, warm buff below, with a bold white eyebrow and a cocked tail.",
+  "female": "Identical to the male, though only he sings the full ringing 'tea-kettle tea-kettle' song.",
+  "source": "account"
+ },
+ {
+  "name": "Eastern Warbling Vireo",
+  "mono": true,
+  "male": "Drab grey-olive above, whitish below, with a pale eyebrow and no wingbars. Genuinely featureless.",
+  "female": "Identical to the male.",
+  "source": "account"
+ },
+ {
+  "name": "American Redstart",
+  "mono": false,
+  "male": "Glossy black with brilliant orange patches on the wings, tail, and sides. Unmistakable.",
+  "female": "Grey and olive with the same pattern picked out in lemon-yellow instead of orange.",
+  "source": "account"
+ },
+ {
+  "name": "Blue-gray Gnatcatcher",
+  "mono": false,
+  "male": "Tiny, slim, blue-grey above and white below, with a white eye-ring and a long black tail edged in white. Thin black eyebrow when breeding.",
+  "female": "Similar but greyer and lacking the black eyebrow.",
+  "source": "account"
+ },
+ {
+  "name": "Chipping Sparrow",
+  "mono": true,
+  "male": "Bright rufous cap, a crisp white eyebrow over a black eye-line, and a clean grey unstreaked breast.",
+  "female": "Identical to the male. In winter the cap dulls to streaky brown and the bird becomes far less distinctive.",
+  "source": "account"
+ },
+ {
+  "name": "Indigo Bunting",
+  "mono": false,
+  "male": "Dazzling electric blue all over in summer; brown with blue flecks in winter. Heavy conical bill.",
+  "female": "Plain warm brown with faint breast streaking and a whitish throat.",
+  "source": "account"
+ },
+ {
+  "name": "Carolina Chickadee",
+  "mono": true,
+  "male": "Black cap and bib with white cheeks: like a Black-capped but slightly smaller, with a crisper bib edge and less white in the wing.",
+  "female": "Identical to the male. Best separated from Black-capped by its faster four-note song.",
+  "source": "account"
+ },
+ {
+  "name": "Cedar Waxwing",
+  "mono": true,
+  "male": "Silky fawn-grey with a black mask, a jaunty crest, a yellow-tipped tail, and red waxy droplets on the wing.",
+  "female": "Nearly identical. The red wing tips increase with age rather than differing by sex.",
+  "source": "account"
+ },
+ {
+  "name": "Eastern Towhee",
+  "mono": false,
+  "male": "Black hood, back and tail, with bright rufous sides and a white belly. Staring red eye.",
+  "female": "Identical pattern, but with warm brown replacing all the black: much more cryptic.",
+  "source": "account"
+ },
+ {
+  "name": "Ruby-throated Hummingbird",
+  "mono": false,
+  "male": "Iridescent emerald above with a brilliant ruby gorget that flashes or looks black depending on the light.",
+  "female": "Green above, white below, with a plain throat and white-tipped outer tail feathers. Slightly larger than the male.",
+  "source": "account"
+ },
+ {
+  "name": "Eastern Kingbird",
+  "mono": true,
+  "male": "Slate-black above, white below, with a white terminal band across the tail like a dipped paintbrush.",
+  "female": "Identical to the male. The concealed red crown stripe is almost never seen.",
+  "source": "account"
+ },
+ {
+  "name": "Palm Warbler",
+  "mono": true,
+  "male": "Brownish warbler that pumps its tail nonstop, rusty cap in spring, bright yellow under the tail, streaky sides.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Palm_warbler",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Chimney Swift",
+  "mono": true,
+  "male": "Uniform sooty grey-brown with a slightly paler throat, long curved wings, and a stubby tail. Chattering, twittering calls.",
+  "female": "Identical to the male; the sexes can't be separated in the field.",
+  "source": "account"
+ },
+ {
+  "name": "Magnolia Warbler",
+  "mono": false,
+  "male": "Spring: black mask and back, white eyebrow, yellow throat and belly with a heavy black \"necklace\" of streaks, big white wing patch, white band across the tail.",
+  "female": "Same pattern but grayer and much duller, with thinner streaks and two wing bars.",
+  "source": "https://en.wikipedia.org/wiki/Magnolia_warbler"
+ },
+ {
+  "name": "Northern Parula",
+  "mono": false,
+  "male": "Blue-gray with a yellow-green back patch, yellow throat and breast, white eye crescents and a dark-and-rusty band across the chest.",
+  "female": "Duller, with little or no chest band.",
+  "source": "https://en.wikipedia.org/wiki/Northern_parula"
+ },
+ {
+  "name": "Rose-breasted Grosbeak",
+  "mono": false,
+  "male": "Black head and back, white underparts, and a bold triangular blood-red bib. Massive pale bill.",
+  "female": "Heavily brown-streaked with a bold white eyebrow and two white wingbars: often mistaken for a big sparrow.",
+  "source": "account"
+ },
+ {
+  "name": "Great Crested Flycatcher",
+  "mono": true,
+  "male": "Grey throat, bright lemon-yellow belly, rufous tail and wing panels, and a shaggy crest.",
+  "female": "Identical to the male. Both are far more often heard: a loud rising 'WHEEP!': than seen in the canopy.",
+  "source": "account"
+ },
+ {
+  "name": "Ruby-crowned Kinglet",
+  "mono": true,
+  "male": "Drab olive with two white wingbars, a broken white eye-ring, and a scarlet crown patch usually kept concealed.",
+  "female": "Identical but with no red crown at all. Both flick their wings constantly.",
+  "source": "account",
+  "note": "red crown usually concealed, treated as one photo"
+ },
+ {
+  "name": "Black-capped Chickadee",
+  "mono": true,
+  "male": "Black cap and bib, crisp white cheeks, grey back, and buff-washed flanks.",
+  "female": "Identical to the male. The whistled 'fee-bee' song is given mostly by males.",
+  "source": "account"
+ },
+ {
+  "name": "Tennessee Warbler",
+  "mono": false,
+  "male": "Spring: plain bright olive back, gray head, white eyebrow and dark eyeline, clean white underparts.",
+  "female": "Duller, with an olive-tinged head and a yellowish wash below.",
+  "source": "https://en.wikipedia.org/wiki/Tennessee_warbler"
+ },
+ {
+  "name": "Eastern Phoebe",
+  "mono": true,
+  "male": "Plain grey-brown above, whitish below, with a dark head and no eye-ring or wingbars. Wags its tail constantly.",
+  "female": "Identical to the male. Both are best told by the tail-wag and the raspy 'FEE-bee' call.",
+  "source": "account"
+ },
+ {
+  "name": "Golden-crowned Kinglet",
+  "mono": false,
+  "male": "Tiny olive-grey bird with a black-bordered crown stripe that is flaming orange in the center.",
+  "female": "Identical but the crown stripe is pure lemon-yellow with no orange.",
+  "source": "account",
+  "note": "male shows an orange center to the yellow crown"
+ },
+ {
+  "name": "Swainson's Thrush",
+  "mono": true,
+  "male": "Olive-brown thrush with bold buffy spectacles around the eye, buff breast spotted brown.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Swainson%27s_thrush",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Bay-breasted Warbler",
+  "mono": false,
+  "male": "Spring: chestnut crown, throat and flanks, black face, creamy patch on the neck, gray streaked back, two white wing bars.",
+  "female": "A paler, washed-out version with only a hint of chestnut.",
+  "source": "https://en.wikipedia.org/wiki/Bay-breasted_warbler"
+ },
+ {
+  "name": "Chestnut-sided Warbler",
+  "mono": false,
+  "male": "Spring: yellow crown, black eyeline and mustache on a white face, bold chestnut stripe down the sides.",
+  "female": "Duller face pattern and less chestnut on the sides.",
+  "source": "https://en.wikipedia.org/wiki/Chestnut-sided_warbler"
+ },
+ {
+  "name": "Eastern Bluebird",
+  "mono": false,
+  "male": "Vivid royal blue above with a rich rusty-orange throat and breast and a white belly.",
+  "female": "Softer grey-blue above with a paler orange breast and a white eye-ring. Blue shows brightest in the wings and tail.",
+  "source": "account"
+ },
+ {
+  "name": "Field Sparrow",
+  "mono": true,
+  "male": "Rusty cap, a plain grey face with a rufous eye-line, a white eye-ring, and a distinctive bright pink bill.",
+  "female": "Identical to the male. The pink bill is the giveaway for both sexes.",
+  "source": "account"
+ },
+ {
+  "name": "Nashville Warbler",
+  "mono": false,
+  "male": "Gray head with a bold white eye-ring, olive back, bright yellow throat and belly, small rusty crown patch.",
+  "female": "Duller, with a grayer-olive head and paler yellow.",
+  "source": "https://en.wikipedia.org/wiki/Nashville_warbler"
+ },
+ {
+  "name": "Wood Thrush",
+  "mono": true,
+  "male": "Warm rusty-brown head and back fading to olive, with a white breast boldly marked in large black spots.",
+  "female": "Identical to the male. Only the male sings the flute-like ee-oh-lay song.",
+  "source": "account"
+ },
+ {
+  "name": "Black-throated Green Warbler",
+  "mono": false,
+  "male": "Bright olive-green crown and back, a vivid yellow face, and a solid black throat and bib.",
+  "female": "Similar but with a mottled, incomplete black throat and duller yellow face.",
+  "source": "account"
+ },
+ {
+  "name": "Willow Flycatcher",
+  "mono": true,
+  "male": "Brown-olive flycatcher with whitish throat, faint or no eye-ring, two wing bars, orange lower bill. Best told by its sneezy \"fitz-bew.\"",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Willow_flycatcher",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "American Tree Sparrow",
+  "mono": true,
+  "male": "Winter sparrow with a rusty cap and eyeline, gray face, two-toned bill (dark above, yellow below) and one dark spot in the middle of a plain breast.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/American_tree_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Black-and-white Warbler",
+  "mono": false,
+  "male": "Boldly striped black and white from head to tail, with a black throat and cheek.",
+  "female": "Same zebra striping but with a white throat and a grey cheek: cleaner, less contrasty.",
+  "source": "account"
+ },
+ {
+  "name": "Blackburnian Warbler",
+  "mono": false,
+  "male": "Spring: fiery orange throat and face framed in black, black back with white stripes, big white wing patch.",
+  "female": "Yellow-orange throat and eyebrow instead of fiery orange, grayer face, two wing bars.",
+  "source": "https://en.wikipedia.org/wiki/Blackburnian_warbler"
+ },
+ {
+  "name": "Purple Martin",
+  "mono": false,
+  "male": "Glossy deep blue-purple all over: the only North American swallow with a dark belly.",
+  "female": "Grey-brown below with a pale collar and a duller, sooty-blue back.",
+  "source": "account"
+ },
+ {
+  "name": "Northern Rough-winged Swallow",
+  "mono": true,
+  "male": "Plain brown back, dusky-brown throat, white belly, square tail. No breast band.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Northern_rough-winged_swallow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Belted Kingfisher",
+  "mono": false,
+  "male": "Shaggy crest, blue-gray head and back, white collar, one blue-gray band across a white chest.",
+  "female": "Same, plus a second, rusty band across the belly that runs down the flanks.",
+  "source": "https://en.wikipedia.org/wiki/Belted_kingfisher"
+ },
+ {
+  "name": "Black-throated Blue Warbler",
+  "mono": false,
+  "male": "Deep blue back, black face, throat and sides, white belly, small white square on the wing.",
+  "female": "Plain olive-brown above, buffy-yellow below, pale eyebrow, and the same small white wing square.",
+  "source": "https://en.wikipedia.org/wiki/Black-throated_blue_warbler"
+ },
+ {
+  "name": "Blackpoll Warbler",
+  "mono": false,
+  "male": "Spring: black cap, bright white cheeks, streaky gray back, white below with black side streaks, pale legs.",
+  "female": "Grayish-olive head with no black cap or white cheek, finely streaked.",
+  "source": "https://en.wikipedia.org/wiki/Blackpoll_warbler"
+ },
+ {
+  "name": "Cape May Warbler",
+  "mono": false,
+  "male": "Spring: chestnut cheek patch, yellow neck sides, yellow breast striped black, large white wing patch.",
+  "female": "Duller and grayer, no chestnut cheek, fainter yellow patch on the neck.",
+  "source": "https://en.wikipedia.org/wiki/Cape_May_warbler"
+ },
+ {
+  "name": "Scarlet Tanager",
+  "mono": false,
+  "male": "Blazing scarlet body with jet-black wings and tail. Nothing else looks remotely like it.",
+  "female": "Olive-yellow with darker olive wings: completely different from the male, and easy to overlook.",
+  "source": "account"
+ },
+ {
+  "name": "Swamp Sparrow",
+  "mono": true,
+  "male": "Rich rufous cap, a plain grey face, a white throat, and rusty wings. Overall the most colorful of the streaky sparrows.",
+  "female": "Very similar, often with a more streaked crown and slightly duller tones.",
+  "source": "account"
+ },
+ {
+  "name": "Acadian Flycatcher",
+  "mono": true,
+  "male": "Greenish-olive flycatcher with a pale eye-ring, two buffy wing bars, long wings and a wide bill with a yellow lower half. Says \"peet-sa!\"",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Acadian_flycatcher",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Brown Thrasher",
+  "mono": true,
+  "male": "Rich rufous above with a heavily black-streaked white breast, a long curved bill, and staring yellow eyes.",
+  "female": "Identical to the male. Both thrash through leaf litter with the bill, hence the name.",
+  "source": "account"
+ },
+ {
+  "name": "Prothonotary Warbler",
+  "mono": false,
+  "male": "Glowing golden-yellow head and breast, olive back, plain blue-gray wings, beady black eye.",
+  "female": "Duller, with a yellow (not golden) head and an olive-washed crown.",
+  "source": "https://en.wikipedia.org/wiki/Prothonotary_warbler"
+ },
+ {
+  "name": "White-crowned Sparrow",
+  "mono": true,
+  "male": "Bold black-and-white striped crown, a clean grey face and breast, and a bright pinkish-orange bill.",
+  "female": "Identical to the male. First-year birds have rusty-brown and tan crown stripes instead of black and white.",
+  "source": "account"
+ },
+ {
+  "name": "Wilson's Warbler",
+  "mono": false,
+  "male": "Small, bright yellow-green warbler with a neat black cap.",
+  "female": "Same, but the cap is smaller, olive or missing.",
+  "source": "https://en.wikipedia.org/wiki/Wilson%27s_warbler"
+ },
+ {
+  "name": "Canada Warbler",
+  "mono": true,
+  "male": "Gray above, yellow below with a necklace of black streaks, bold yellow spectacles.",
+  "female": "Same pattern; the necklace is fainter.",
+  "source": "https://en.wikipedia.org/wiki/Canada_warbler",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Least Flycatcher",
+  "mono": true,
+  "male": "Small, gray-olive flycatcher with a bold white eye-ring, two white wing bars and a short bill. Says a dry \"che-bek.\"",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Least_flycatcher",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Ovenbird",
+  "mono": true,
+  "male": "Olive-brown above, boldly spotted below, with a bold white eye-ring and an orange crown stripe bordered in black.",
+  "female": "Identical to the male. Walks, rather than hops, along the forest floor.",
+  "source": "account"
+ },
+ {
+  "name": "Yellow-throated Warbler",
+  "mono": true,
+  "male": "Grey above, with a brilliant yellow throat, a bold black-and-white face pattern, and black side streaks.",
+  "female": "Identical to the male, perhaps marginally duller.",
+  "source": "account"
+ },
+ {
+  "name": "Veery",
+  "mono": true,
+  "male": "Tawny-cinnamon thrush with only faint, blurry spots on a buffy breast and a plain face.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Veery",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Blue-headed Vireo",
+  "mono": true,
+  "male": "Blue-gray hood with bold white spectacles, olive back, white throat, yellow-washed sides, two white wing bars.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Blue-headed_vireo"
+ },
+ {
+  "name": "Brown Creeper",
+  "mono": true,
+  "male": "Streaky brown above and silvery-white below, with a thin decurved bill and a stiff tail used as a prop.",
+  "female": "Identical to the male. Its high, thin song is at the very top of human hearing.",
+  "source": "account"
+ },
+ {
+  "name": "Eastern Meadowlark",
+  "mono": true,
+  "male": "Brilliant yellow underparts crossed by a bold black V on the chest; cryptic brown streaked back.",
+  "female": "Identical to the male but slightly duller and smaller.",
+  "source": "account"
+ },
+ {
+  "name": "Hermit Thrush",
+  "mono": true,
+  "male": "Warm brown above with a rusty tail it flicks upward, a spotted breast, and a bold white eye-ring.",
+  "female": "Identical to the male. The rusty tail contrasting with the browner back is the key mark.",
+  "source": "account"
+ },
+ {
+  "name": "Orchard Oriole",
+  "mono": false,
+  "male": "Black hood, back and tail, deep brick-chestnut belly, shoulder and rump. Adult males only; first-year males are yellow-green with a black bib.",
+  "female": "Olive-green above, yellow below, two white wing bars, no black.",
+  "source": "https://en.wikipedia.org/wiki/Orchard_oriole"
+ },
+ {
+  "name": "Lincoln's Sparrow",
+  "mono": true,
+  "male": "Neat sparrow with a gray face, buffy mustache and a buff breast band crossed by fine black streaks.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Lincoln%27s_sparrow"
+ },
+ {
+  "name": "Northern Mockingbird",
+  "mono": true,
+  "male": "Grey above, pale below, with two white wingbars and huge white wing patches that flash in flight.",
+  "female": "Identical to the male. Both sexes aggressively defend territory, dive-bombing cats and people alike.",
+  "source": "account"
+ },
+ {
+  "name": "Northern Waterthrush",
+  "mono": true,
+  "male": "Brown-backed ground warbler that bobs its tail, with a narrow buffy-yellow eyebrow and a pale yellowish breast heavily streaked dark, streaked throat.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Northern_waterthrush"
+ },
+ {
+  "name": "Yellow-throated Vireo",
+  "mono": true,
+  "male": "Bright yellow throat and breast, yellow spectacles, olive head and back, gray rump, white belly and two bold white wing bars.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Yellow-throated_vireo",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Blue-winged Warbler",
+  "mono": false,
+  "male": "Bright yellow head and body, thin black line through the eye, blue-gray wings with two white wing bars.",
+  "female": "Duller, with less yellow on the crown and a fainter eyeline.",
+  "source": "https://en.wikipedia.org/wiki/Blue-winged_warbler"
+ },
+ {
+  "name": "Fox Sparrow",
+  "mono": true,
+  "male": "Big, rich rusty-red sparrow: gray face and back streaked red, breast covered in bold reddish spots that merge in the middle. Scratches in leaves.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Fox_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Red-breasted Nuthatch",
+  "mono": false,
+  "male": "Blue-grey above, rusty-orange below, with a black cap and a bold white eyebrow over a black eye-line.",
+  "female": "Same pattern but with a grey cap and paler, buffier underparts.",
+  "source": "account"
+ },
+ {
+  "name": "Rock Pigeon",
+  "mono": true,
+  "male": "Endlessly variable, but classically blue-grey with a white rump, two black wingbars, and an iridescent green-purple neck.",
+  "female": "Nearly identical, with slightly less neck iridescence. Both sexes feed young on 'crop milk'.",
+  "source": "account"
+ },
+ {
+  "name": "White-eyed Vireo",
+  "mono": true,
+  "male": "Olive above with yellow 'spectacles', two white wingbars, yellow flanks, and a startling white iris.",
+  "female": "Identical to the male, white iris and all. Juveniles have dark eyes that pale over the first year.",
+  "source": "account"
+ },
+ {
+  "name": "Yellow-billed Cuckoo",
+  "mono": true,
+  "male": "Long, slim bird: plain brown above, white below, curved bill with a yellow lower half, big white spots under a long tail, rufous flash in the wings.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Yellow-billed_cuckoo"
+ },
+ {
+  "name": "Hooded Warbler",
+  "mono": false,
+  "male": "Bright yellow face surrounded by a full black hood and throat, olive back, flashes white in the tail.",
+  "female": "Olive-green above, yellow face and underparts, little or no black hood.",
+  "source": "https://en.wikipedia.org/wiki/Hooded_warbler"
+ },
+ {
+  "name": "Horned Lark",
+  "mono": false,
+  "male": "Ground bird of bare fields: black mask and chest band on a pale yellow face, tiny black \"horns\" in spring.",
+  "female": "Same pattern but paler and duller, with smaller black marks and less obvious horns.",
+  "source": "https://en.wikipedia.org/wiki/Horned_lark",
+  "note": "female marks from field guides, source only describes the male"
+ },
+ {
+  "name": "Marsh Wren",
+  "mono": true,
+  "male": "Small brown wren with a bold white eyebrow, dark cap, black back striped white, often cocks its tail in cattails.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Marsh_wren",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Philadelphia Vireo",
+  "mono": true,
+  "male": "Small, plain vireo with a gray cap, dark line through the eye, white eyebrow, no wing bars, yellow wash strongest on the throat.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Philadelphia_vireo",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Rusty Blackbird",
+  "mono": false,
+  "male": "Spring: plain glossy black with a pale yellow eye. Fall and winter: feathers edged rusty.",
+  "female": "Spring: slate gray. Fall: rusty-brown with a buffy eyebrow and the same pale eye.",
+  "source": "https://en.wikipedia.org/wiki/Rusty_blackbird"
+ },
+ {
+  "name": "Sora",
+  "mono": true,
+  "male": "Small marsh rail with a short, thick yellow bill, black face and throat, gray breast, barred flanks.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Sora_(bird)"
+ },
+ {
+  "name": "Bank Swallow",
+  "mono": true,
+  "male": "Small brown-backed swallow with a white throat and a clean brown band across the white chest.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Sand_martin",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Cliff Swallow",
+  "mono": true,
+  "male": "Square-tailed swallow with a pale forehead patch, dark rusty throat and cheeks, and a buffy-orange rump.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/American_cliff_swallow"
+ },
+ {
+  "name": "Common Nighthawk",
+  "mono": false,
+  "male": "Long, pointed wings with a white bar near each tip, white throat, and a white band across the notched tail. Flies at dusk.",
+  "female": "Buffy throat and no white band in the tail; same wing bars.",
+  "source": "https://en.wikipedia.org/wiki/Common_nighthawk",
+  "note": "female marks from field guides, source only describes the male tail band"
+ },
+ {
+  "name": "Louisiana Waterthrush",
+  "mono": true,
+  "male": "Brown-backed ground warbler that bobs its whole rear end, with a bold white eyebrow that widens behind the eye, white throat, buff flanks and pink legs.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Louisiana_waterthrush"
+ },
+ {
+  "name": "Mourning Warbler",
+  "mono": false,
+  "male": "Olive above, yellow below, with a gray hood and a black patch on the upper breast. No eye-ring.",
+  "female": "Paler gray-brown hood, no black patch, often a thin broken eye-ring.",
+  "source": "https://en.wikipedia.org/wiki/Mourning_warbler"
+ },
+ {
+  "name": "Pine Warbler",
+  "mono": false,
+  "male": "Plain olive-green back, unstreaked yellow throat and breast, two white wing bars, faint streaks on the sides.",
+  "female": "Duller: olive-brown above with only a pale yellow wash below.",
+  "source": "https://en.wikipedia.org/wiki/Pine_warbler"
+ },
+ {
+  "name": "Savannah Sparrow",
+  "mono": true,
+  "male": "Streaky brown field sparrow with a short notched tail and a small yellow eyebrow in front of the eye.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Savannah_sparrow"
+ },
+ {
+  "name": "Wild Turkey",
+  "mono": false,
+  "male": "Iridescent bronze body, bare red-and-blue head with wattles and a fleshy snood, and a bristly 'beard' on the chest. Fans the tail in display.",
+  "female": "Smaller, duller, and browner, with a bluish bare head and usually no beard. Far more cryptic than the male.",
+  "source": "account"
+ },
+ {
+  "name": "Winter Wren",
+  "mono": true,
+  "male": "Tiny round dark-brown wren with a stubby upturned tail, pale eyebrow and fine barring on the wings, belly and tail.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Winter_wren",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Yellow-breasted Chat",
+  "mono": true,
+  "male": "Big for a warbler: bright yellow throat and breast, olive back, white spectacles, heavy bill, long tail.",
+  "female": "Same as male; lores can look grayer.",
+  "source": "https://en.wikipedia.org/wiki/Yellow-breasted_chat",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Bobolink",
+  "mono": false,
+  "male": "Breeding: black face and underparts, creamy-yellow nape, white shoulders and rump, like a tuxedo worn backwards.",
+  "female": "Buffy-yellow with bold dark stripes on the crown and back, like a big sparrow.",
+  "source": "https://en.wikipedia.org/wiki/Bobolink"
+ },
+ {
+  "name": "Dickcissel",
+  "mono": false,
+  "male": "Yellow eyebrow and breast with a black V on the chest like a small meadowlark, rusty shoulder, gray head.",
+  "female": "Duller and browner: yellow wash on the breast and eyebrow, no black bib.",
+  "source": "https://en.wikipedia.org/wiki/Dickcissel"
+ },
+ {
+  "name": "Gray-cheeked Thrush",
+  "mono": true,
+  "male": "Cold gray-olive thrush with gray cheeks, faint eye-ring and dark spots on a whitish breast.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Gray-cheeked_thrush",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Alder Flycatcher",
+  "mono": true,
+  "male": "Olive flycatcher with a faint eye-ring, white throat and two wing bars. Best told by its burry \"fee-BEE-o.\"",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Alder_flycatcher",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "American Pipit",
+  "mono": true,
+  "male": "Slim, tail-pumping ground bird of bare fields: plain gray-brown back, buffy breast with fine streaks, thin dark bill, white outer tail feathers.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/American_pipit",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Black-billed Cuckoo",
+  "mono": true,
+  "male": "Long, slim, brown above and white below, with an all-dark curved bill, a thin red eye-ring and small white spots under the tail.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Black-billed_cuckoo",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Cerulean Warbler",
+  "mono": false,
+  "male": "Sky-blue back, white below with a thin dark necklace across the throat and streaks down the sides, two white wing bars.",
+  "female": "Blue-green above, pale yellowish below, pale eyebrow, no necklace.",
+  "source": "https://en.wikipedia.org/wiki/Cerulean_warbler"
+ },
+ {
+  "name": "Grasshopper Sparrow",
+  "mono": true,
+  "male": "Flat-headed, short-tailed sparrow with a plain buffy face and breast, white eye-ring and a yellow-orange spot in front of the eye.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Grasshopper_sparrow"
+ },
+ {
+  "name": "Pine Siskin",
+  "mono": true,
+  "male": "Heavily streaked brown and buff with subtle yellow flashes in the wings and tail, and a sharply pointed bill.",
+  "female": "Identical to the male, typically with less yellow in the wing.",
+  "source": "account"
+ },
+ {
+  "name": "Prairie Warbler",
+  "mono": false,
+  "male": "Bright yellow below with bold black streaks on the sides, black marks under and through the eye, olive back with chestnut streaks. Pumps its tail.",
+  "female": "Duller, with fainter face marks and side streaks.",
+  "source": "https://en.wikipedia.org/wiki/Prairie_warbler"
+ },
+ {
+  "name": "Purple Finch",
+  "mono": false,
+  "male": "Raspberry-red wash over the whole head, breast and back: richer and more extensive than a House Finch.",
+  "female": "Boldly streaked brown and white with a strong white eyebrow and dark cheek patch: a much crisper face than a female House Finch.",
+  "source": "account"
+ },
+ {
+  "name": "Yellow-bellied Flycatcher",
+  "mono": true,
+  "male": "Small greenish flycatcher with a yellow throat and belly, yellowish eye-ring and wing bars.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Yellow-bellied_flycatcher",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Blue Grosbeak",
+  "mono": false,
+  "male": "Deep blue with two chestnut wing bars, black around the base of a big silver-gray bill.",
+  "female": "Warm cinnamon-brown with two buffy-brown wing bars and a few blue feathers.",
+  "source": "https://en.wikipedia.org/wiki/Blue_grosbeak"
+ },
+ {
+  "name": "Connecticut Warbler",
+  "mono": false,
+  "male": "Big, ground-walking warbler with a full gray hood, bold complete white eye-ring, olive back and yellow belly.",
+  "female": "Browner hood with a whitish throat; the full eye-ring is still there.",
+  "source": "https://en.wikipedia.org/wiki/Connecticut_warbler"
+ },
+ {
+  "name": "Eastern Whip-poor-will",
+  "mono": false,
+  "male": "Bark-patterned nightjar with a black throat edged by a white band and broad white corners on the tail.",
+  "female": "The throat band and tail corners are buffy instead of white.",
+  "source": "https://en.wikipedia.org/wiki/Eastern_whip-poor-will"
+ },
+ {
+  "name": "Henslow's Sparrow",
+  "mono": true,
+  "male": "Flat-headed, big-billed sparrow with an olive-green head and nape, rusty wings and a finely streaked breast.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Henslow%27s_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Kentucky Warbler",
+  "mono": true,
+  "male": "Olive back, bright yellow underparts, yellow spectacles and a black sideburn running down from the eye.",
+  "female": "Same pattern with slightly less black on the face.",
+  "source": "https://en.wikipedia.org/wiki/Kentucky_warbler",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Lapland Longspur",
+  "mono": false,
+  "male": "Spring: black face and bib, white stripe behind the eye, chestnut nape. Winter: buffy face with a dark-edged ear patch and rusty wing panel.",
+  "female": "Paler and plainer at all seasons, with no black face; a faint smudge on the breast at most.",
+  "source": "https://en.wikipedia.org/wiki/Lapland_longspur",
+  "note": "female marks from field guides, source only describes the male"
+ },
+ {
+  "name": "Orange-crowned Warbler",
+  "mono": true,
+  "male": "Plain olive-gray warbler with faint blurry streaks on dull yellow underparts, thin dark eyeline, no wing bars, yellow under the tail. The orange crown is rarely seen.",
+  "female": "Same pattern, a little duller.",
+  "source": "https://en.wikipedia.org/wiki/Orange-crowned_warbler",
+  "note": "subtle sex difference, treated as one photo"
+ },
+ {
+  "name": "Snow Bunting",
+  "mono": false,
+  "male": "Winter: white with rusty-buff cap, cheeks and back, flashing big white wing patches in flight. Spring: crisp white with a solid black back and black wingtips.",
+  "female": "Browner back with brown-edged feathers and smaller white wing patches.",
+  "source": "https://en.wikipedia.org/wiki/Snow_bunting"
+ },
+ {
+  "name": "Summer Tanager",
+  "mono": false,
+  "male": "Rosy red all over, including the wings, with a big pale bill. No crest and no black mask.",
+  "female": "Mustard-yellow below, olive-yellow above, same big pale bill.",
+  "source": "https://en.wikipedia.org/wiki/Summer_tanager"
+ },
+ {
+  "name": "Bell's Vireo",
+  "mono": true,
+  "male": "Small, plain gray-olive vireo with a faint eye-ring, faint wing bars and a pale yellow wash on the sides.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Bell%27s_vireo",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Brown Booby",
+  "mono": false,
+  "male": "Big seabird: chocolate-brown head, neck and back sharply cut off from a white belly, pale yellow bill, bluish skin around the eye.",
+  "female": "Same pattern, larger, with yellowish skin around the eye.",
+  "source": "https://en.wikipedia.org/wiki/Brown_booby"
+ },
+ {
+  "name": "Evening Grosbeak",
+  "mono": false,
+  "male": "Golden-yellow body, dark brown head with a bright yellow eyebrow, black wings with big white patches, huge pale green bill.",
+  "female": "Silvery gray-olive with a yellowish nape, black-and-white wings and tail.",
+  "source": "https://en.wikipedia.org/wiki/Evening_grosbeak"
+ },
+ {
+  "name": "Golden-winged Warbler",
+  "mono": false,
+  "male": "Gray body, yellow crown and wing patch, black mask and black throat set off by white.",
+  "female": "Same pattern with the mask and throat in gray instead of black.",
+  "source": "https://en.wikipedia.org/wiki/Golden-winged_warbler"
+ },
+ {
+  "name": "Harris's Sparrow",
+  "mono": true,
+  "male": "Big sparrow with a pink bill. Breeding: black crown, face and bib on a gray head. Winter: buffy face, less black.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Harris%27s_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Kirtland's Warbler",
+  "mono": false,
+  "male": "Blue-gray back streaked black, yellow below with black side streaks, black lores and a broken white eye-ring. Bobs its tail.",
+  "female": "Browner and less boldly marked, with gray lores.",
+  "source": "https://en.wikipedia.org/wiki/Kirtland%27s_warbler"
+ },
+ {
+  "name": "Lark Sparrow",
+  "mono": true,
+  "male": "Bold harlequin face of chestnut, white and black stripes, a single dark spot on a white breast, and a long black tail with white corners.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Lark_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Nelson's Sparrow",
+  "mono": true,
+  "male": "Small marsh sparrow with a bright orange face framing a gray cheek, gray nape, buffy breast with blurry streaks.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Nelson%27s_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Northern Shrike",
+  "mono": true,
+  "male": "Gray songbird with a hooked bill, narrow black mask, black wings and tail with white patches. Larger and paler than Loggerhead, faint barring below.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Northern_shrike",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Olive-sided Flycatcher",
+  "mono": true,
+  "male": "Big-headed flycatcher on a high dead snag: dark olive-gray \"vest\" open over a white throat and center breast, white tufts by the rump. Says \"quick-three-beers.\"",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Olive-sided_flycatcher"
+ },
+ {
+  "name": "Redpoll",
+  "mono": false,
+  "male": "Small streaky finch with a red forehead cap, tiny black chin, and a rosy-pink wash across the breast.",
+  "female": "Same red cap and black chin, but no pink on the breast.",
+  "source": "https://en.wikipedia.org/wiki/Common_redpoll",
+  "note": "female marks from field guides, source only describes the male"
+ },
+ {
+  "name": "Ring-necked Pheasant",
+  "mono": false,
+  "male": "Spectacular copper body flecked with black, an iridescent green head, bold red face wattles, a white neck ring, and an enormously long pointed tail.",
+  "female": "Mottled buff-brown throughout with a shorter pointed tail: beautifully camouflaged against stubble and grass.",
+  "source": "account"
+ },
+ {
+  "name": "Sedge Wren",
+  "mono": true,
+  "male": "Small buffy wren with a streaked crown and back, faint eyebrow, short tail. Sings from sedges and wet grass.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Sedge_wren"
+ },
+ {
+  "name": "Vesper Sparrow",
+  "mono": true,
+  "male": "Streaky gray-brown field sparrow with a white eye-ring, small rusty shoulder patch and white outer tail feathers that flash in flight.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Vesper_sparrow",
+  "note": "no sex note in source"
+ },
+ {
+  "name": "Worm-eating Warbler",
+  "mono": true,
+  "male": "Plain olive-brown back, warm buff head boldly striped with black, buffy breast, pink legs.",
+  "female": "Same as male.",
+  "source": "https://en.wikipedia.org/wiki/Worm-eating_warbler"
+ },
+ {
+  "name": "Yellow-headed Blackbird",
+  "mono": false,
+  "male": "Black body with a bright golden-yellow head and breast and a white wing patch.",
+  "female": "Brown, with a dull yellow throat, breast and eyebrow.",
+  "source": "https://en.wikipedia.org/wiki/Yellow-headed_blackbird"
+ }
+]

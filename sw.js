@@ -3,7 +3,7 @@
  * CACHE VERSION MUST MATCH THE VERSION BADGE IN index.html.
  * Bump it on every deploy or installed devices never see the update.
  */
-const VERSION = 'v5.1';
+const VERSION = 'v5.4';
 const SHELL   = `field-journal-shell-${VERSION}`;
 const PACKS   = `field-journal-packs-${VERSION}`;
 
@@ -13,6 +13,14 @@ const SHELL_FILES = [
   './index.html',
   './manifest.json',
   './icon.svg',
+  './fonts.css',
+  './caveat-latin-400-normal.woff2',
+  './caveat-latin-600-normal.woff2',
+  './caveat-latin-700-normal.woff2',
+  './special-elite-latin-400-normal.woff2',
+  './im-fell-english-latin-400-normal.woff2',
+  './im-fell-english-latin-400-italic.woff2',
+  './cutive-mono-latin-400-normal.woff2',
 ];
 
 self.addEventListener('install', e => {
@@ -23,12 +31,12 @@ self.addEventListener('install', e => {
   );
 });
 
-// Drop every cache that isn't this version.
+// Drop this app's old caches only (never other apps on the same domain).
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
-        keys.filter(k => k !== SHELL && k !== PACKS)
+        keys.filter(k => k.startsWith('field-journal-') && k !== SHELL && k !== PACKS)
             .map(k => caches.delete(k))
       ))
       .then(() => self.clients.claim())

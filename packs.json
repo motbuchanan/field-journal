@@ -4,7 +4,7 @@
   {
    "id": "ohio",
    "name": "Ohio",
-   "subtitle": "269 species \u2014 built from 12 years of eBird checklists",
+   "subtitle": "269 species: built from 12 years of eBird checklists",
    "speciesCount": 269,
    "file": "pack-ohio.json",
    "status": "available"
@@ -12,7 +12,7 @@
   {
    "id": "blank",
    "name": "Start From Scratch",
-   "subtitle": "Empty list \u2014 add every species yourself",
+   "subtitle": "Empty list: add every species yourself",
    "speciesCount": 0,
    "file": "pack-blank.json",
    "status": "available"
