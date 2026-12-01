@@ -59,6 +59,11 @@ habitat and behavior are qualitative and hand-written.
 
 If you spot an error, open an issue. Birders will find things I didn't.
 
+eBird makes its data free for non-commercial use, with credit to eBird and
+the Cornell Lab of Ornithology. Field Journal is free with no ads, so it
+uses the data on those terms. Anyone building a paid version from these
+packs needs permission from eBird first.
+
 ---
 
 ## Install it on your phone
@@ -98,6 +103,7 @@ picker. Serve it over HTTP (as above, or via GitHub Pages) for the full app.
 
     build-pack-from-ebird.py    generates a pack from eBird data
     regions.md                  eBird region codes per pack
+    ebird-download-checklist.md one link per state, dates set, for building packs
     species-*.py                hand-written species accounts
     ROADMAP.md                  where the project stands and what's next
 

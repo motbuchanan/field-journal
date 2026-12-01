@@ -17,6 +17,7 @@
   a `packVersion` and installed phones pick up a newer pack automatically
 - v5.4: guide text on the photo rule matches how it works now
 - v5.5: new app icon (teal journal, orange bird) for the home screen, browser tab and iPhone
+- Dec 1 2026, pack builder: merges species-fieldmarks.json (mono, male, female), refuses to build with gaps, --report lists what's missing and possible renames, stamps packVersion, strips em dashes from prose; regions.md now covers all 48 states plus DC (DE, MD, DC added to Northeast; AR, LA to Southeast); ebird-download-checklist.md added; eBird terms noted in the README
 
 ## Locked decisions
 - Local-first and offline. No account, no tracking.
@@ -28,9 +29,7 @@
 - No body measurements in packs.
 
 ## Queue
-1. Builder merges field marks, writes `mono`, and refuses to build a pack
-   with gaps
-2. Lower 48 region packs, one at a time: Midwest, Northeast, Southeast,
+1. Lower 48 region packs, one at a time: Midwest, Northeast, Southeast,
    Texas & Oklahoma, Southwest, California, Northwest
-3. New silhouettes for roadrunner, kiskadee and frigatebird (southern packs)
-4. Later: decide on Alaska, Hawaii, Canada and Mexico
+2. New silhouettes for roadrunner, kiskadee and frigatebird (southern packs)
+3. Later: decide on Alaska, Hawaii, Canada and Mexico

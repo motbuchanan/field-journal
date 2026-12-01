@@ -37,6 +37,17 @@ Multiple states in one region? Pass them all:
         --input ~/Downloads/ebird_US-OH*.txt ~/Downloads/ebird_US-MI*.txt \
         --id midwest --name "Midwest" --out pack-midwest.json
 
+Run it with `--report` first. It lists every species that still needs an
+entry in `species-fieldmarks.json` (most common first) and any name that
+looks like a renamed bird, such as "House Wren" next to "Northern House
+Wren". A sighting saved under one name won't carry over to the other, so
+settle renames before a pack ships. The real build stops with exit code 2
+until every species has field marks. It stamps `packVersion` with today's
+date; pass `--pack-version` to set it.
+
+`regions.md` lists the eBird codes for each pack, and
+`ebird-download-checklist.md` has a link per state with the dates set.
+
 Each state is weighted by how many checklists it contributes. A species on
 30% of Kansas lists but absent from heavily-birded Ohio comes out *uncommon*
 region-wide, not common. That's correct.

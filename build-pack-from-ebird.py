@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_pack_from_ebird.py — generate an authoritative region pack.
+build-pack-from-ebird.py: generate an authoritative region pack.
 
 WHY THIS EXISTS
 ---------------
@@ -16,18 +16,23 @@ An eBird bar chart export for the region. To get one:
 
   1. Go to  https://ebird.org/barchart?r=US-OH        (swap in your region)
      Multiple states:  https://ebird.org/barchart?r=US-OH,US-MI,US-IN
-  2. Set the date range (use all years for a full picture).
-  3. Click "Download Histogram Data" — you get a .txt/.tsv file.
+  2. Set the date range to 2015 through the current year. Older years
+     describe where birds used to be, not where they are now.
+  3. Click "Download Histogram Data". You get a .txt/.tsv file.
 
 USAGE
 -----
-  python3 build_pack_from_ebird.py \
-      --input   ebird_US-OH__1900_2026_1_12_barchart.txt \
+  python3 build-pack-from-ebird.py \
+      --input   US-OH.txt US-IN.txt US-MI.txt ... \
       --id      midwest \
       --name    "Midwest" \
       --subtitle "Ohio Valley, Great Plains & prairie states" \
-      --min-freq 0.005 \
-      --out     ../packs/midwest.json
+      --out     pack-midwest.json
+
+  First run it with --report: it lists every species that still needs a
+  field-marks entry in species-fieldmarks.json, and any name that looks
+  like a renamed bird. The real build refuses to write a pack until every
+  species has field marks.
 
 FREQUENCY -> STATUS
 -------------------
@@ -41,11 +46,47 @@ the species. We map peak weekly frequency to the app's three statuses:
 --min-freq drops true vagrants so a pack doesn't balloon with birds
 nobody will see. 0.005 (one checklist in 200) is a sane default.
 """
-import argparse, csv, json, os, re, sys
+import argparse, csv, json, os, re, sys, datetime
+
+# ── Field marks + photo rule (one entry per species, shared by all packs) ──
+def load_fieldmarks():
+    here = os.path.dirname(os.path.abspath(__file__))
+    p = os.path.join(here, 'species-fieldmarks.json')
+    if not os.path.exists(p):
+        sys.exit('species-fieldmarks.json is missing; it must sit next to this script.')
+    out = {}
+    for e in json.load(open(p, encoding='utf-8')):
+        out[e['name'].lower()] = e
+    return out
+
+def known_names():
+    # every species name already used by a shipped pack or the field-marks file
+    here = os.path.dirname(os.path.abspath(__file__))
+    names = set()
+    for f in os.listdir(here):
+        if re.match(r'pack-[a-z-]+\.json$', f):
+            try:
+                for sp in json.load(open(os.path.join(here, f), encoding='utf-8')).get('species', []):
+                    names.add(sp['name'])
+            except Exception:
+                pass
+    return names
 
 # ── Qualitative species notes (plumage, diet, habitat, behavior) ──
 # These are descriptive, not numeric, and are merged in where available.
-# A species with no entry here still ships — it just gets no prose.
+# A species with no entry here still ships; it just gets no prose.
+CONJ = {'but','and','or','so','yet','though','while','which','then','not'}
+def no_dashes(t):
+    # house rule: no em dashes in shipped text. ': ' before a list or
+    # explanation, ', ' before a conjunction or around an aside.
+    if isinstance(t, list): return [no_dashes(x) for x in t]
+    if not isinstance(t, str): return t
+    def sent(m):
+        x = m.group(0)
+        if x.count(' \u2014 ') >= 2: return x.replace(' \u2014 ', ', ')
+        return re.sub(r' \u2014 (\w+)', lambda mm: (', ' if mm.group(1).lower() in CONJ else ': ') + mm.group(1), x)
+    return re.sub(r'[^.!?]+[.!?]?', sent, t).replace('\u2014', ', ')
+
 def load_descriptions():
     here = os.path.dirname(os.path.abspath(__file__))
     ns = {}
@@ -92,7 +133,7 @@ WOODPECKER_WORDS = ('woodpecker','sapsucker','flicker')
 # identical icons is useless to scan.
 # ONLY assign a glyph where it is actually right. There is no heron
 # emoji and no gull emoji. Using a flamingo for a Great Blue Heron, or a
-# peace dove for a Ring-billed Gull, is not a near-miss — it is a pink
+# peace dove for a Ring-billed Gull, is not a near-miss. It is a pink
 # bird standing in for a grey one, and a birder reads that as an error.
 # A neutral bird is honest. A wrong bird is not.
 EMOJI_RULES = [
@@ -140,8 +181,8 @@ def parse_barchart(path):
     per taxon with 48 frequency values (4 bins per month).
 
     Frequency = share of complete checklists reporting that species.
-    We take each species' PEAK weekly value — how findable it is at its
-    best time of year — and also return the mean sample size so several
+    We take each species' PEAK weekly value (how findable it is at its
+    best time of year) and also return the mean sample size so several
     states can be merged with correct weighting.
     """
     rows, sample = [], 0.0
@@ -173,7 +214,7 @@ def merge_regions(paths):
     Combine several state exports into one regional frequency.
 
     A species on 40% of Ohio lists and 2% of Kansas lists is not 21%
-    region-wide — it depends how many checklists each state contributes.
+    region-wide; it depends how many checklists each state contributes.
     So we weight each state's frequency by its checklist sample size.
     A species absent from a state contributes a real zero for that state,
     which is what stops a locally-common bird from looking region-wide.
@@ -229,14 +270,26 @@ def main():
     ap.add_argument('--name', required=True)
     ap.add_argument('--subtitle', default='')
     ap.add_argument('--min-freq', type=float, default=0.005)
-    ap.add_argument('--out', required=True)
+    ap.add_argument('--out', required=False)
+    ap.add_argument('--pack-version', default=datetime.date.today().isoformat(),
+                    help='Bump when a pack changes so installed phones pick it up (default: today)')
+    ap.add_argument('--report', action='store_true',
+                    help='List species missing field marks and possible renames, then stop')
     a = ap.parse_args()
+    if not a.report and not a.out:
+        sys.exit('--out is required unless --report is used')
 
     for p in a.input:
         if not os.path.exists(p):
             sys.exit(f'No such file: {p}')
 
     desc = load_descriptions()
+    marks = load_fieldmarks()
+    known = known_names() | {e['name'] for e in marks.values()}
+    known_by_key = {}
+    for n in known:
+        known_by_key.setdefault(match_key(n), set()).add(n)
+    missing, renames = [], []
     # index the written accounts under BOTH their literal and normalized keys
     desc_by_key = {}
     for k, v in desc.items():
@@ -258,6 +311,13 @@ def main():
         seen.add(name.lower())
 
         d = desc_by_key.get(name.lower()) or desc_by_key.get(match_key(name)) or {}
+        fm = marks.get(name.lower())
+        if not fm:
+            missing.append((name, freq))
+        if name not in known:
+            others = known_by_key.get(match_key(name), set()) - {name}
+            if others:
+                renames.append((name, sorted(others)))
         acct_emoji = d.get('emoji')
         entry = {
             'name':   name,
@@ -267,23 +327,41 @@ def main():
             'tags':   d.get('tags') or [group_for(name)],
             'region': f'Reported on {freq*100:.1f}% of {a.name} checklists at peak season (eBird).',
         }
-        for k in ('about', 'male', 'female', 'diet', 'habitat'):
+        for k in ('about', 'diet', 'habitat'):
             if d.get(k):
-                entry[k] = d[k]
+                entry[k] = no_dashes(d[k])
+        if fm:
+            entry['mono'] = bool(fm['mono'])
+            entry['male'] = fm['male']
+            entry['female'] = fm['female']
         species.append(entry)
+
+    if renames:
+        print('POSSIBLE RENAMES (a sighting saved under the old name would not carry over):')
+        for n, o in renames:
+            print(f'  {n}  <->  {", ".join(o)}')
+    if missing:
+        print(f'MISSING FIELD MARKS: {len(missing)} species need an entry in species-fieldmarks.json')
+        for n, f in sorted(missing, key=lambda x: -x[1]):
+            print(f'  {n}  ({f*100:.1f}% of checklists at peak)')
+    if a.report:
+        print(f'report only: {len(species)} species would ship, {len(missing)} missing field marks')
+        return
+    if missing:
+        sys.exit(2)
 
     order = {'waterfowl': 0, 'raptor': 1, 'woodpecker': 2, 'songbird': 3}
     species.sort(key=lambda s: (order.get(s['tags'][0], 9), -s['freq'], s['name']))
 
     pack = {
         'id': a.id, 'name': a.name, 'subtitle': a.subtitle,
-        'schema': 1, 'speciesCount': len(species),
+        'schema': 1, 'packVersion': a.pack_version, 'speciesCount': len(species),
         'source': 'Species list and frequency from eBird bar chart data.',
         'species': species,
     }
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
-    with open(a.out, 'w') as fh:
-        json.dump(pack, fh, indent=1)
+    with open(a.out, 'w', encoding='utf-8') as fh:
+        json.dump(pack, fh, indent=1, ensure_ascii=False)
 
     withprose = sum(1 for s in species if 'about' in s)
     print(f'{a.out}')
