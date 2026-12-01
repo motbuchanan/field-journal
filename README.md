@@ -88,7 +88,7 @@ picker. Serve it over HTTP (as above, or via GitHub Pages) for the full app.
     index.html                  the whole app: HTML, CSS and JS in one file
     sw.js                       service worker (VERSION must match index.html)
     manifest.json               PWA manifest
-    icon.svg
+    icon-*.png, apple-touch-icon.png   app icons
     fonts.css + *.woff2         the app's fonts, served locally
 
     packs.json                  the pack list the app reads at startup

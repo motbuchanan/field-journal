@@ -3,7 +3,7 @@
  * CACHE VERSION MUST MATCH THE VERSION BADGE IN index.html.
  * Bump it on every deploy or installed devices never see the update.
  */
-const VERSION = 'v5.4';
+const VERSION = 'v5.5';
 const SHELL   = `field-journal-shell-${VERSION}`;
 const PACKS   = `field-journal-packs-${VERSION}`;
 
@@ -13,6 +13,10 @@ const SHELL_FILES = [
   './index.html',
   './manifest.json',
   './icon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
+  './apple-touch-icon.png',
   './fonts.css',
   './caveat-latin-400-normal.woff2',
   './caveat-latin-600-normal.woff2',

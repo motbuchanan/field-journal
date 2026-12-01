@@ -1,6 +1,6 @@
 # Field Journal Roadmap
 
-**Current:** v5.4 · Nov 30 2026 (public build), Ohio pack 2026-11-30
+**Current:** v5.5 · Dec 1 2026 (public build), Ohio pack 2026-11-30
 
 ## Shipped
 - v4.6: region packs loaded at runtime, Ohio pack (269 species from eBird),
@@ -16,6 +16,7 @@
   a checked `mono` value (species-fieldmarks.json, sources cited); packs carry
   a `packVersion` and installed phones pick up a newer pack automatically
 - v5.4: guide text on the photo rule matches how it works now
+- v5.5: new app icon (teal journal, orange bird) for the home screen, browser tab and iPhone
 
 ## Locked decisions
 - Local-first and offline. No account, no tracking.
